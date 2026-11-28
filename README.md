@@ -1,15 +1,15 @@
 ![Omni Player — Your games, together.](./assets/omni/hero.png)
 
 <p align="center">
-  <a href="https://github.com/Wakkatobakka/Omni-Player/releases/download/v0.6.0/Omni-Player-0.6.0.apk"><img src="./assets/omni/download.png" width="46%" alt="Download Omni Player v0.6.0 APK"></a>
+  <a href="https://github.com/Wakkatobakka/Omni-Player/releases"><img src="./assets/omni/download.png" width="46%" alt="Download Omni Player APK"></a>
   <a href="#find-a-game"><img src="./assets/omni/game-guide.png" width="46%" alt="Find your game and the matching original files"></a>
 </p>
 
 <p align="center"><a href="#get-playing">Get playing</a> · <a href="#find-a-game">Find a game</a> · <a href="#see-it-running">See it running</a> · <a href="#setup-help">Setup help</a> · <a href="#why-omni">Why Omni</a></p>
 
-<p align="center"><strong>Android 11+ · ARM64 · v0.6.0 beta</strong></p>
+<p align="center"><strong>Android 11+ · ARM64 · Public beta</strong></p>
 
-Play old flip-phone, N-Gage, Zeebo, and early iPhone games on Android. Bring the matching original files; the compatibility bridges are included.
+**Omni Player supports 92 games** across flip phones, N-Gage, Zeebo, iPhone, and now Zune HD. Bring the matching original files. The compatibility bridges are included.
 
 <a name="download-and-play"></a>
 
@@ -19,8 +19,8 @@ Play old flip-phone, N-Gage, Zeebo, and early iPhone games on Android. Bring the
   <tr>
     <td width="56%" valign="middle">
       <p>
-        <a href="https://github.com/Wakkatobakka/Omni-Player/releases/download/v0.6.0/Omni-Player-0.6.0.apk"><img src="./assets/omni/get-playing/install-omni.png" width="100%" alt="01 Install Omni — download the Android APK"></a><br>
-        <sub>Open the APK after download.</sub>
+        <a href="https://github.com/Wakkatobakka/Omni-Player/releases"><img src="./assets/omni/get-playing/install-omni.png" width="100%" alt="01 Install Omni — download the Android APK"></a><br>
+        <sub>Open Assets on the newest public beta and download the APK.</sub>
       </p>
       <p>
         <a href="#find-a-game"><img src="./assets/omni/get-playing/find-a-game.png" width="100%" alt="02 Find a game — open the game guides"></a><br>
@@ -41,8 +41,8 @@ Play old flip-phone, N-Gage, Zeebo, and early iPhone games on Android. Bring the
 
 ## Find a game
 
-- **Flip phones, Zeebo, and N-Gage.** [Search the Public Pile by title](https://wakkatobakka.github.io/#games) or use the [Omni Game Guide](./GAME_GUIDE.md#choose-a-game).
-- **Early iPhone games.** Find the listed `.ipa` in the [Apple Bridge Game Guide](https://github.com/Wakkatobakka/Apple-Bridge/blob/main/GAME_GUIDE.md#choose-a-game) and load it directly in Omni v0.6.0. [Apple Bridge](https://github.com/Wakkatobakka/Apple-Bridge) is also available as a standalone player for Android.
+- **Flip phones, Zeebo, N-Gage, and Zune HD.** [Search the Public Pile by title](https://wakkatobakka.github.io/#games) or use the [Omni Game Guide](./GAME_GUIDE.md#choose-a-game).
+- **Early iPhone games.** Find the listed `.ipa` in the [Apple Bridge Game Guide](https://github.com/Wakkatobakka/Apple-Bridge/blob/main/GAME_GUIDE.md#choose-a-game) and load it directly in Omni. [Apple Bridge](https://github.com/Wakkatobakka/Apple-Bridge) is also available as a standalone player for Android.
 
 Each guide entry tells you which file to load and where it came from.
 
@@ -62,7 +62,7 @@ Tap a preview to watch. Game files: [Final Fantasy VII: Snowboarding](./GAME_GUI
 
 The iPhone clips were recorded in Apple Bridge. [More gameplay clips](https://wakkatobakka.github.io/#gameplay) · [Watch Sonic Jump](https://wakkatobakka.github.io/videos/omni/sonic-jump.mp4)
 
-Play with touch controls and haptics, or connect a Bluetooth controller and customize its mapping. Some iPhone game actions still use touch or tilt. Omni fits the full game picture to your screen in portrait or landscape.
+Play with touch controls and haptics, or connect a Bluetooth controller and customize its mapping. Some iPhone game actions still use touch or tilt. For games with Omni-drawn controls, use **Edit layout** to move or resize buttons. Omni saves your layout per game, orientation, and control mode.
 
 ## Setup help
 
@@ -72,7 +72,7 @@ Play with touch controls and haptics, or connect a Bluetooth controller and cust
 
 - **Load a game.** Open Omni and tap **Load Game**, select the matching original file, and let the import finish. Then tap the game's tile in your library to play.
 - **Match the platform and edition.** The same title can have different versions for different phones. Follow the import notes in the guide for your game.
-- **Keep multi-file games together.** Load matching ZIP, RAR, or 7z game archives intact. Supported standalone JAR, EXN, and `.n-gage` files can be loaded directly. For iPhone games, import the complete original `.ipa`.
+- **Keep multi-file games together.** Load matching ZIP, RAR, or 7z game archives intact. Supported standalone JAR, EXN, `.n-gage`, and Zune HD `.zcp` files can be loaded directly. For iPhone games, import the complete original `.ipa`.
 - **ExEn and N-Gage first run.** Connect once so Omni can prepare the platform support, then Omni can reuse those files offline. For offline ExEn setup, supply the original EXEN-V2 Emulator ZIP.
 
 <a name="public-betas-and-update-history"></a>

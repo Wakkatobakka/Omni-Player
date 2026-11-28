@@ -4,14 +4,14 @@
 
 Find your game, choose the edition listed below, then open **Omni → Load Game** and select the matching original. Omni includes the compatibility bridges. You supply the original game files.
 
-[Get Omni Player v0.6.0](https://github.com/Wakkatobakka/Omni-Player/releases/tag/v0.6.0) · [Search the Public Pile](https://wakkatobakka.github.io/#games) · [Setup and help](README.md)
+[Get Omni Player](https://github.com/Wakkatobakka/Omni-Player/releases) · [Search the Public Pile](https://wakkatobakka.github.io/#games) · [Setup and help](README.md)
 
 **Looking for iPhone games?** Use the [Apple Bridge Game Guide](https://github.com/Wakkatobakka/Apple-Bridge/blob/main/GAME_GUIDE.md#choose-a-game) to find the matching original IPA, then load it in Omni.
 
 Choose a game
 -------------
 
-This list covers the 58 games outside the iPhone collection in the APK attached to the Omni Player v0.6.0 release. Tap a game name for the exact filename and import notes. A few source pages offer several editions. For those, follow the choices in the game’s notes. For DoJa, use the named entry and variant in [Keitai World Launcher](https://keitaiarchive.org/downloads.html).
+This table covers 61 games across flip phones, Zeebo, N-Gage, and Zune HD. The iPhone guide has 32 titles, including the iPhone edition of DOOM II RPG. Both editions of that game count as one title in Omni’s 92-game library. Tap a game name for the exact filename and import notes. A few source pages offer several editions. For those, follow the choices in the game’s notes. For DoJa, use the named entry and variant in [Keitai World Launcher](https://keitaiarchive.org/downloads.html).
 
 | Game | Platform and edition | Original file |
 | --- | --- | --- |
@@ -42,11 +42,13 @@ This list covers the 58 games outside the iPhone collection in the APK attached 
 | [Earthworm Jim: Special Edition](#game-earthworm-jim-special-edition) | BREW · English | [Choose English BREW download](https://www.myabandonware.com/game/earthworm-jim-special-edition-wa0) |
 | [Final Fantasy VII: Snowboarding](#game-final-fantasy-vii-snowboarding) | DoJa · English · offline edition | [Keitai World Launcher entry](https://wakkatobakka.github.io/doja-archive/games/final-fantasy-7-snowboarding--9d7097ec/index.html) |
 | [God of War: Betrayal](#game-god-of-war-betrayal) | J2ME · Nokia 352×416 · v1.4.58 · 6 languages | [Download multi-edition ZIP](https://archive.org/download/j2me-hipnosis/God%20of%20War%20-%20Betrayal.zip) |
+| [Hexic](#game-hexic) | Zune HD | `Hexic_Zune_EN.zip` |
 | [Kingdom Hearts V CAST](#game-kingdom-hearts-v-cast) | BREW · English · recovered chapters | [Download ZIP from Drive](https://drive.usercontent.google.com/download?id=15vA80gl_MJCKEUyAm8aFytDU8vwz0KiM&export=download) |
 | [Lost in Blue Mobile](#game-lost-in-blue-mobile) | DoJa · Japanese · Marina & Riku · Patched | [Keitai World Launcher entry](https://wakkatobakka.github.io/doja-archive/games/lost-in-blue-mobile-marina-riku-hen--a9ceb499/index.html) |
 | [Mega Man: Rush Marine](#game-mega-man-rush-marine) | BREW · English · v1.1.11 | [Choose BREW 1.1.11](https://www.myabandonware.com/game/mega-man-rush-marine-vw9) |
 | [Metal Gear Solid Mobile](#game-metal-gear-solid-mobile) | BREW · English · US full game | [Download US BREW ZIP](https://archive.org/download/mgsmobile_us_full_unsigned/mgsmobile_us_full_unsigned.zip) |
 | [Monster Hunter i](#game-monster-hunter-i) | DoJa · English patch and Japanese · one title with two language editions | [Keitai World Launcher entry](https://wakkatobakka.github.io/doja-archive/games/monster-hunter-i-for-sh--c05e73b0/index.html) |
+| [Mushihimesama Gaiden](#game-mushihimesama-gaiden) | DoJa · Japanese | [Keitai World Launcher entry](https://wakkatobakka.github.io/doja-archive/games/mushihimesama-gaiden--aa7c5a9c/index.html) |
 | [Mutant Alert](#game-mutant-alert) | ExEn · English · v1.2 | [Choose ExEn download](https://www.myabandonware.com/game/mutant-alert-yym) |
 | [Need for Speed Carbon](#game-need-for-speed-carbon) | Zeebo / BREW · Portuguese (Brazil) · Domine a Cidade | [Download Zeebo ZIP](https://archive.org/download/zeebo-arquivista/Need%20For%20Speed%20-%20Carbon%20-%20Domine%20a%20Cidade.zip) |
 | [Nowhere](#game-nowhere) | J2ME · English · Sony Ericsson K790 · v01.00.05 | [Choose Sony Ericsson K790](https://www.myabandonware.com/game/nowhere-w3p) |
@@ -64,6 +66,7 @@ This list covers the 58 games outside the iPhone collection in the APK attached 
 | [Sonic Jump](#game-sonic-jump) | DoJa · English patch | [Keitai World Launcher entry](https://wakkatobakka.github.io/doja-archive/games/sonic-jump--48b3c9a0/index.html) |
 | [Sonic N](#game-sonic-n) | N-Gage · Classic N-Gage edition | [Download RAR](https://archive.org/download/ngagecrackedgamescollection/N-Gage%20cracked%20games%20collection.rar/N-Gage%20cracked%20games%20collection%2FSonicN.rar) |
 | [South Park](#game-south-park) | ExEn · English · 13 original minigames | [Choose ExEn download](https://www.myabandonware.com/game/south-park-yyu) |
+| [Space Battle 2](#game-space-battle-2) | Zune HD · English | `Space Battle 2.zcp` |
 | [Spider-Man 2 3D](#game-spider-man-2-3d) | BREW · English · NY Rooftops | [Choose BREW NY Rooftops](https://www.myabandonware.com/game/spider-man-2-3d-ny-rooftops-y7x) |
 | [Spider-Man: Doc Ock](#game-spider-man-doc-ock) | J2ME · Spider-Man VS Doc Ock · Sony Pictures · v6.2.20 | [Download JAR](https://archive.org/download/HugeJavaMobileGameDump/Huge%20Java%20Mobile%20Game%20Dump%20%28mastiwap%20dir%201%29.zip/_2A_2ASpecial%20Games%20Collection%2F1111%20Java%20Games%2FSpider-man%20VS%20Doc%20Ock%2Fspider%20-%20Mastiwap.Com.jar) |
 | [Star Wars: The Force Unleashed](#game-star-wars-the-force-unleashed) | N-Gage 2.0 · Nokia 5320 compatibility profile | [Download .n-gage](https://archive.org/download/Dance.Fabulous.nGage/N-Gage%202.0/Games/Full/Star.Wars.The.Force.Unleashed.n-gage) |
@@ -77,7 +80,7 @@ This list covers the 58 games outside the iPhone collection in the APK attached 
 Import and first-time setup
 --------------------------
 
-- Use the exact original listed for your game. Standalone JAR, EXN and `.n-gage` files go directly into **Load Game**. Keep multi-file games in their complete ZIP, RAR or 7z unless the game notes say to extract a file.
+- Use the exact original listed for your game. Standalone JAR, EXN, `.n-gage`, and supported Zune HD `.zcp` files go directly into **Load Game**. Keep multi-file games in their complete ZIP, RAR or 7z unless the game notes say to extract a file.
 - ExEn and N-Gage prepare platform support on first use. Connect once for setup, then Omni can reuse the local files offline. For offline ExEn setup, use the original EXEN-V2 Emulator ZIP.
 - The guide identifies files for import. Public builds are betas, and some games may have issues later in play.
 
@@ -314,6 +317,7 @@ SHA-256: `53049d6a72c6501869d45fa80d6b69fbd4d12dba5b3ec6363ac58e8580209a6f`
 - Platform: BREW
 - Edition: English · LG AX830
 - Files: `d2rp.zip`
+- Also supported: [iPhone edition and original IPA](https://github.com/Wakkatobakka/Apple-Bridge/blob/main/GAME_GUIDE.md#doom-ii-rpg)
 - Source: [Download ZIP](https://archive.org/download/qualcomm-brew-games/Qualcomm%20BREW%20Games.zip/brew2018%2Fd2rp.zip)
 - Source status: The source file matches the saved Omni original.
 - Import: Find `brew2018/d2rp.zip` in the collection. Keep the game archive intact; Load Game → select it.
@@ -414,6 +418,16 @@ SHA-256: `59ed43fcf04339a441b010ed66f87d15df58942bba3a2c32ffae65f1f9c19bf5`
 - Source status: The source file matches the saved Omni original.
 - Import: The ZIP contains multiple handset versions. Extract the named 352×416 v1.4.58 JAR and select that JAR in Load Game.
 
+## Hexic
+<a name="game-hexic"></a>
+<!-- game-id: hexic -->
+
+- Platform: Zune HD
+- Edition: Zune HD
+- Files: `Hexic_Zune_EN.zip`
+- Source: Use your matching original Zune HD ZIP.
+- Import: In Omni, tap **Load Game** and select the intact ZIP.
+
 ## Kingdom Hearts V CAST
 <a name="game-kingdom-hearts-v-cast"></a>
 <!-- game-id: kingdom-hearts-v-cast -->
@@ -469,6 +483,16 @@ SHA-256: `59ed43fcf04339a441b010ed66f87d15df58942bba3a2c32ffae65f1f9c19bf5`
 - Source: [Keitai World Launcher entry](https://wakkatobakka.github.io/doja-archive/games/monster-hunter-i-for-sh--c05e73b0/index.html)
 - Source status: In Keitai World Launcher, select `[ENGLISH PATCH] Monster Hunter i for SH` or `Monster Hunter i for SH`.
 - Import: For English, choose the **English Patch** entry. For Japanese, use the **Sideloadable** variant. Load the complete DoJa archive. Omni groups the two editions under one game.
+
+## Mushihimesama Gaiden
+<a name="game-mushihimesama-gaiden"></a>
+<!-- game-id: mushihimesama-gaiden -->
+
+- Platform: DoJa
+- Edition: DoJa · Japanese
+- Files: `Mushihimesama_Gaiden_doja.zip`
+- Source: [Keitai World Launcher entry](https://wakkatobakka.github.io/doja-archive/games/mushihimesama-gaiden--aa7c5a9c/index.html)
+- Import: Find the Japanese Mushihimesama Gaiden entry in Keitai World Launcher. Import the complete DoJa ZIP.
 
 ## Mutant Alert
 <a name="game-mutant-alert"></a>
@@ -670,6 +694,16 @@ SHA-256: `677551517d997378baf27adb8f089f4ebaea0cee2ae00621b999059656ef6f57`
 - Source: [Choose ExEn download](https://www.myabandonware.com/game/south-park-yyu)
 - Source status: The listed edition and 130,816-byte size match the saved Omni original.
 - Import: Choose the ExEn download, then Load Game → select the EXN. Omni prepares ExEn platform support on first use; connect once, then reuse its offline cache.
+
+## Space Battle 2
+<a name="game-space-battle-2"></a>
+<!-- game-id: space-battle-2 -->
+
+- Platform: Zune HD
+- Edition: Zune HD · English
+- Files: `Space Battle 2.zcp`
+- Source: Use your matching original Space Battle 2 ZCP.
+- Import: In Omni, tap **Load Game** and select the intact ZCP.
 
 ## Spider-Man 2 3D
 <a name="game-spider-man-2-3d"></a>
