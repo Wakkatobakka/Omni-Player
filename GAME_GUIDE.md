@@ -42,7 +42,7 @@ This table covers 61 games across flip phones, Zeebo, N-Gage, and Zune HD. The i
 | [Earthworm Jim: Special Edition](#game-earthworm-jim-special-edition) | BREW · English | [Choose English BREW download](https://www.myabandonware.com/game/earthworm-jim-special-edition-wa0) |
 | [Final Fantasy VII: Snowboarding](#game-final-fantasy-vii-snowboarding) | DoJa · English · offline edition | [Keitai World Launcher entry](https://wakkatobakka.github.io/doja-archive/games/final-fantasy-7-snowboarding--9d7097ec/index.html) |
 | [God of War: Betrayal](#game-god-of-war-betrayal) | J2ME · Nokia 352×416 · v1.4.58 · 6 languages | [Download multi-edition ZIP](https://archive.org/download/j2me-hipnosis/God%20of%20War%20-%20Betrayal.zip) |
-| [Hexic](#game-hexic) | Zune HD | `Hexic_Zune_EN.zip` |
+| [Hexic](#game-hexic) | Zune HD | [Download hexic.zip](https://archive.org/download/zune-hd-official-apps-unpacked/hexic.zip) |
 | [Kingdom Hearts V CAST](#game-kingdom-hearts-v-cast) | BREW · English · recovered chapters | [Download ZIP from Drive](https://drive.usercontent.google.com/download?id=15vA80gl_MJCKEUyAm8aFytDU8vwz0KiM&export=download) |
 | [Lost in Blue Mobile](#game-lost-in-blue-mobile) | DoJa · Japanese · Marina & Riku · Patched | [Keitai World Launcher entry](https://wakkatobakka.github.io/doja-archive/games/lost-in-blue-mobile-marina-riku-hen--a9ceb499/index.html) |
 | [Mega Man: Rush Marine](#game-mega-man-rush-marine) | BREW · English · v1.1.11 | [Choose BREW 1.1.11](https://www.myabandonware.com/game/mega-man-rush-marine-vw9) |
@@ -66,7 +66,7 @@ This table covers 61 games across flip phones, Zeebo, N-Gage, and Zune HD. The i
 | [Sonic Jump](#game-sonic-jump) | DoJa · English patch | [Keitai World Launcher entry](https://wakkatobakka.github.io/doja-archive/games/sonic-jump--48b3c9a0/index.html) |
 | [Sonic N](#game-sonic-n) | N-Gage · Classic N-Gage edition | [Download RAR](https://archive.org/download/ngagecrackedgamescollection/N-Gage%20cracked%20games%20collection.rar/N-Gage%20cracked%20games%20collection%2FSonicN.rar) |
 | [South Park](#game-south-park) | ExEn · English · 13 original minigames | [Choose ExEn download](https://www.myabandonware.com/game/south-park-yyu) |
-| [Space Battle 2](#game-space-battle-2) | Zune HD · English | `Space Battle 2.zcp` |
+| [Space Battle 2](#game-space-battle-2) | Zune HD · English | [Download space_battle_2.zip](https://archive.org/download/zune-hd-official-apps-unpacked/space_battle_2.zip) |
 | [Spider-Man 2 3D](#game-spider-man-2-3d) | BREW · English · NY Rooftops | [Choose BREW NY Rooftops](https://www.myabandonware.com/game/spider-man-2-3d-ny-rooftops-y7x) |
 | [Spider-Man: Doc Ock](#game-spider-man-doc-ock) | J2ME · Spider-Man VS Doc Ock · Sony Pictures · v6.2.20 | [Download JAR](https://archive.org/download/HugeJavaMobileGameDump/Huge%20Java%20Mobile%20Game%20Dump%20%28mastiwap%20dir%201%29.zip/_2A_2ASpecial%20Games%20Collection%2F1111%20Java%20Games%2FSpider-man%20VS%20Doc%20Ock%2Fspider%20-%20Mastiwap.Com.jar) |
 | [Star Wars: The Force Unleashed](#game-star-wars-the-force-unleashed) | N-Gage 2.0 · Nokia 5320 compatibility profile | [Download .n-gage](https://archive.org/download/Dance.Fabulous.nGage/N-Gage%202.0/Games/Full/Star.Wars.The.Force.Unleashed.n-gage) |
@@ -80,7 +80,7 @@ This table covers 61 games across flip phones, Zeebo, N-Gage, and Zune HD. The i
 Import and first-time setup
 --------------------------
 
-- Use the exact original listed for your game. Standalone JAR, EXN, `.n-gage`, and supported Zune HD `.zcp` files go directly into **Load Game**. Keep multi-file games in their complete ZIP, RAR or 7z unless the game notes say to extract a file.
+- Use the exact original listed for your game. Standalone JAR, EXN and `.n-gage` files go directly into **Load Game**. Keep multi-file games in their complete ZIP, RAR or 7z unless the game notes say to extract a file.
 - ExEn and N-Gage prepare platform support on first use. Connect once for setup, then Omni can reuse the local files offline. For offline ExEn setup, use the original EXEN-V2 Emulator ZIP.
 - The guide identifies files for import. Public builds are betas, and some games may have issues later in play.
 
@@ -424,9 +424,9 @@ SHA-256: `59ed43fcf04339a441b010ed66f87d15df58942bba3a2c32ffae65f1f9c19bf5`
 
 - Platform: Zune HD
 - Edition: Zune HD
-- Files: `Hexic_Zune_EN.zip`
-- Source: Use your matching original Zune HD ZIP.
-- Import: In Omni, tap **Load Game** and select the intact ZIP.
+- Files: `hexic.zip` · 2,718,129 bytes
+- Source: [Download unpacked ZIP from Zune Archive](https://archive.org/download/zune-hd-official-apps-unpacked/hexic.zip)
+- Import: In Omni, tap **Load Game** and select `hexic.zip` intact.
 
 ## Kingdom Hearts V CAST
 <a name="game-kingdom-hearts-v-cast"></a>
@@ -701,9 +701,10 @@ SHA-256: `677551517d997378baf27adb8f089f4ebaea0cee2ae00621b999059656ef6f57`
 
 - Platform: Zune HD
 - Edition: Zune HD · English
-- Files: `Space Battle 2.zcp`
-- Source: Use your matching original Space Battle 2 ZCP.
-- Import: In Omni, tap **Load Game** and select the intact ZCP.
+- Files: `space_battle_2.zip` · 14,404,932 bytes
+- Source: [Download unpacked ZIP from Zune Archive](https://archive.org/download/zune-hd-official-apps-unpacked/space_battle_2.zip)
+- Source status: This ZIP imported in a signed Omni test build.
+- Import: In Omni, tap **Load Game** and select `space_battle_2.zip` intact.
 
 ## Spider-Man 2 3D
 <a name="game-spider-man-2-3d"></a>
