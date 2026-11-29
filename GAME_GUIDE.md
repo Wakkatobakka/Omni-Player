@@ -255,7 +255,7 @@ SHA-256: `24a5132d74934da520c31dbdfcb31e434675fc8f4671daa95cb7050def9078c8`
 - Source: [Download JAR from boxon](https://kumisuke.jp/boxon/gamessa/ddrsa/DDRSA.jar)
 - Source status: The source file matches the saved Omni original.
 - Import: Load the original `DDRSA.jar`. Omni supplies the original Ni-hao! starter-song content automatically and includes the separately identified Night Shift and Pocket Circuit bridge compositions. No separate starter-song setup is required.
-- Add-on tracks: [Download the DDR SA track packs](https://wakkatobakka.github.io/#ddr-sa-tracks). Open DDR SA in Omni Player, tap **Import ZIP**, and select the downloaded ZIP intact.
+- Add-on tracks: [Download the DDR SA track packs](https://wakkatobakka.github.io/#game-ddr-sa). Open DDR SA in Omni Player, tap **Import ZIP**, and select the downloaded ZIP intact.
 - Credits: boxon created the original game; TAM Music Factory supplied the original sample MIDI. Wakka's bridge restoration and added compositions are identified separately.
 
 ## Dead Rising
