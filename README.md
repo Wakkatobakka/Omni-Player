@@ -9,7 +9,9 @@
 
 <p align="center"><strong>Android 11+ · ARM64 · Public beta</strong></p>
 
-**Omni Player supports 92 games** across flip phones, N-Gage, Zeebo, iPhone, and now Zune HD. Bring the matching original files. The compatibility bridges are included.
+**Omni Player supports 94 games** across flip phones, N-Gage, Zeebo, iPhone, and Zune HD. Bring the matching original files. The compatibility bridges are included.
+
+**New in 0.6.2** · [Kingdom Hearts coded](./GAME_GUIDE.md#game-kingdom-hearts-coded) and [Devil May Cry: Dante × Vergil](./GAME_GUIDE.md#game-devil-may-cry-dante-x-vergil).
 
 <a name="download-and-play"></a>
 
@@ -60,7 +62,7 @@ Tap a preview to watch. Game files: [Final Fantasy VII: Snowboarding](./GAME_GUI
 | https://github.com/user-attachments/assets/933bbbde-c75e-41d9-8a28-947e0a6763aa | https://github.com/user-attachments/assets/f69c9bd3-9a90-40e7-9d85-1a07151b5a22 |
 | [Game files](https://github.com/Wakkatobakka/Apple-Bridge/blob/main/GAME_GUIDE.md#mass-effect-infiltrator) | [Game files](https://github.com/Wakkatobakka/Apple-Bridge/blob/main/GAME_GUIDE.md#gta-vice-city) |
 
-The iPhone clips were recorded in Apple Bridge. [More gameplay clips](https://wakkatobakka.github.io/#gameplay) · [Watch Sonic Jump](https://wakkatobakka.github.io/videos/omni/sonic-jump.mp4)
+The iPhone clips were recorded in Apple Bridge. [More gameplay clips](https://wakkatobakka.github.io/#watch) · [Watch Sonic Jump](https://wakkatobakka.github.io/videos/omni/sonic-jump.mp4)
 
 Play with touch controls and haptics, or connect a Bluetooth controller and customize its mapping. Some iPhone game actions still use touch or tilt. For games with Omni-drawn controls, use **Edit layout** to move or resize buttons. Omni saves your layout per game, orientation, and control mode.
 

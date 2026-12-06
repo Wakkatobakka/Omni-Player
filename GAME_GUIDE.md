@@ -11,7 +11,7 @@ Find your game, choose the edition listed below, then open **Omni → Load Game*
 Choose a game
 -------------
 
-This table covers 61 games across flip phones, Zeebo, N-Gage, and Zune HD. The iPhone guide has 32 titles, including the iPhone edition of DOOM II RPG. Both editions of that game count as one title in Omni’s 92-game library. Tap a game name for the exact filename and import notes. A few source pages offer several editions. For those, follow the choices in the game’s notes. For DoJa, use the named entry and variant in [Keitai World Launcher](https://keitaiarchive.org/downloads.html).
+This table covers 63 games across flip phones, Zeebo, N-Gage, and Zune HD. The iPhone guide has 32 titles, including the iPhone edition of DOOM II RPG. Both editions of that game count as one title in Omni’s 94-game library. Tap a game name for the exact filename and import notes. A few source pages offer several editions. For those, follow the choices in the game’s notes. For DoJa, use the named entry and variant in [Keitai World Launcher](https://keitaiarchive.org/downloads.html).
 
 | Game | Platform and edition | Original file |
 | --- | --- | --- |
@@ -31,6 +31,7 @@ This table covers 61 games across flip phones, Zeebo, N-Gage, and Zune HD. The i
 | [DDR SA](#game-ddr-sa) | J2ME · Original v0.4 · boxon · 2006 | [Download JAR from boxon](https://kumisuke.jp/boxon/gamessa/ddrsa/DDRSA.jar) |
 | [Dead Rising](#game-dead-rising) | J2ME · v1.0.1 · 176×208 | [Choose 2 MB J2ME bundle](https://www.myabandonware.com/game/dead-rising-wc4) |
 | [DeadShot](#game-deadshot) | DoJa · English · Devil May Cry: DeadShot | [Keitai World Launcher entry](https://wakkatobakka.github.io/doja-archive/games/devil-may-cry-deadshot--ae689f62/index.html) |
+| [Devil May Cry: Dante × Vergil](#game-devil-may-cry-dante-x-vergil) | BREW · English · 240 × 400 | Matching inner BREW ZIP |
 | [Digital Devil Story: Megami Tensei](#game-digital-devil-story-megami-tensei) | J2ME · English | [Choose English J2ME](https://www.myabandonware.com/game/digital-devil-story-megami-tensei-9sz) |
 | [Dirge of Cerberus: Lost Episode](#game-dirge-of-cerberus-lost-episode) | DoJa · English patch · complete English 1.0 package | [Keitai World Launcher entry](https://wakkatobakka.github.io/doja-archive/games/final-fantasy-7-dirge-of-cerberus-lost-episode--d29675e2/index.html) |
 | [DOOM II RPG](#game-doom-ii-rpg) | BREW · English · LG AX830 | [Download ZIP](https://archive.org/download/qualcomm-brew-games/Qualcomm%20BREW%20Games.zip/brew2018%2Fd2rp.zip) |
@@ -43,6 +44,7 @@ This table covers 61 games across flip phones, Zeebo, N-Gage, and Zune HD. The i
 | [Final Fantasy VII: Snowboarding](#game-final-fantasy-vii-snowboarding) | DoJa · English · offline edition | [Keitai World Launcher entry](https://wakkatobakka.github.io/doja-archive/games/final-fantasy-7-snowboarding--9d7097ec/index.html) |
 | [God of War: Betrayal](#game-god-of-war-betrayal) | J2ME · Nokia 352×416 · v1.4.58 · 6 languages | [Download multi-edition ZIP](https://archive.org/download/j2me-hipnosis/God%20of%20War%20-%20Betrayal.zip) |
 | [Hexic](#game-hexic) | Zune HD | [Download hexic.zip](https://archive.org/download/zune-hd-official-apps-unpacked/hexic.zip) |
+| [Kingdom Hearts coded](#game-kingdom-hearts-coded) | DoCoMo STAR · Original Japanese release · recovered STAR game and SD data | [Keitai World Launcher](https://keitaiarchive.org/downloads.html) and recovered SD data |
 | [Kingdom Hearts V CAST](#game-kingdom-hearts-v-cast) | BREW · English · recovered chapters | [Download ZIP from Drive](https://drive.usercontent.google.com/download?id=15vA80gl_MJCKEUyAm8aFytDU8vwz0KiM&export=download) |
 | [Lost in Blue Mobile](#game-lost-in-blue-mobile) | DoJa · Japanese · Marina & Riku · Patched | [Keitai World Launcher entry](https://wakkatobakka.github.io/doja-archive/games/lost-in-blue-mobile-marina-riku-hen--a9ceb499/index.html) |
 | [Mega Man: Rush Marine](#game-mega-man-rush-marine) | BREW · English · v1.1.11 | [Choose BREW 1.1.11](https://www.myabandonware.com/game/mega-man-rush-marine-vw9) |
@@ -288,6 +290,18 @@ SHA-256: `53049d6a72c6501869d45fa80d6b69fbd4d12dba5b3ec6363ac58e8580209a6f`
 - Import: Load the whole ZIP with JAR, JAM and scratchpad.
 - Credits: [Individual bridge notes and credits](https://github.com/Wakkatobakka/DeadShot-Bridge)
 
+## Devil May Cry: Dante × Vergil
+<a name="game-devil-may-cry-dante-x-vergil"></a>
+<!-- game-id: devil-may-cry-dante-x-vergil -->
+
+- Platform: BREW
+- Edition: English · 240 × 400
+- Files: `Devil May Cry - Dante x Vergil.zip` (matching copy: `Dante_x_Vergil_BREW.zip`)
+- Source: Matching inner ZIP from `DMC - Java ME and BREW Games.7z`
+- Source status: The verified reference ZIP is 1,655,953 bytes and contains `271041/dmc_mas.mod` and `12875/imicro3d.mod`. A public download link for this exact BREW edition is unverified.
+- Import: If you have the outer 7z collection, extract the named inner ZIP. In Omni 0.6.2 or later, tap Load Game and select the inner ZIP intact. Use the BREW edition for this entry. To hear both music and sound effects, choose Music + Effects from the gameplay menu.
+- Credits: Original game by Capcom. Android bridge by Wakkatobakka.
+
 ## Digital Devil Story: Megami Tensei
 <a name="game-digital-devil-story-megami-tensei"></a>
 <!-- game-id: digital-devil-story-megami-tensei -->
@@ -428,6 +442,19 @@ SHA-256: `59ed43fcf04339a441b010ed66f87d15df58942bba3a2c32ffae65f1f9c19bf5`
 - Files: `hexic.zip` · 2,718,129 bytes
 - Source: [Download unpacked ZIP from Zune Archive](https://archive.org/download/zune-hd-official-apps-unpacked/hexic.zip)
 - Import: In Omni, tap **Load Game** and select `hexic.zip` intact.
+
+## Kingdom Hearts coded
+<a name="game-kingdom-hearts-coded"></a>
+<!-- game-id: kingdom-hearts-coded -->
+
+- Platform: DoCoMo STAR
+- Edition: Original Japanese release · recovered STAR game and SD data
+- Files: STAR game ZIP (with `Kingdom_Hearts_Coded.jam`, `Kingdom_Hearts_Coded.jar`, and `Kingdom_Hearts_Coded.sp`) and recovered `Kingdom_Hearts_Coded_sdcarddata.zip`
+- Source: [Keitai World Launcher](https://keitaiarchive.org/downloads.html)
+- Source status: Search the launcher for Kingdom Hearts Coded. Choose the full game and its recovered SD data. Side Episode and Kingdom Hearts V CAST have their own files.
+- Import: In Omni 0.6.2 or later, tap Load Game and select the STAR game ZIP and SD-data ZIP together. Omni also accepts the matching originals combined in one ZIP. Keep the game and recovered SD contents together. The first import prepares the STAR program and audio.
+- Credits: Original game by Square Enix. [Yuvi and the Keitai recovery team](https://medium.com/@yuviapp/the-big-one-saving-kingdom-hearts-coded-from-keitai-jail-2ff715e4ea18) recovered the phone release. Desktop STAR support by the [openDoJa contributors](https://github.com/GrenderG/openDoJa). Omni’s English overlay is an independent, heavily AI-assisted effort. Aid1043 translated the demo and has worked on a separate translation of the original.
+- English: Omni includes a partial translation of menus and story text and timed English subtitles for four movies. Open the in-game three-dot menu and choose **Import English Patch** when you have a compatible translation ZIP. **Use Built-in English** restores the bundled translation. Some later scenes and movies remain in Japanese. Avatar Kingdom account services are unavailable offline.
 
 ## Kingdom Hearts V CAST
 <a name="game-kingdom-hearts-v-cast"></a>
