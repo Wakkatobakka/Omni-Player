@@ -25,3 +25,18 @@ FONT_LICENSE.txt. Ordinary README text stays native and selectable.
 
 Keep image paths and files together. These graphics work in GitHub READMEs
 without scripts, custom CSS, hosted fonts or external badge services.
+
+README showcase, public beta 0.6.2
+
+DOOM II RPG: the BREW panel uses the LG AX830 bridge's native reloaded-save
+capture. The iPhone panel uses the assault-rifle tutorial frame from the
+iPhone bridge's touchHLE host replay. These are bridge-test captures.
+Both retain their original aspect ratios.
+
+Kingdom Hearts coded: Wonderland dialogue frame from Wakka's Back on Phones
+widescreen trailer, 00:34.6. Recovery and STAR credits appear with the image.
+https://www.youtube.com/watch?v=YdY3tUiSXZU
+
+Devil May Cry: Dante x Vergil: the keypad is a control diagram based on the
+BREW bridge's default bindings. The gameplay and action buttons are two crops
+from the same frame of Wakka's Android promo at 00:05.7.

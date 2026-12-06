@@ -1,93 +1,91 @@
-![Omni Player — Your games, together.](./assets/omni/hero.png)
+<h1 align="center"><img src="./assets/omni/hero.png" width="560" alt="Omni Player — Your games, together."></h1>
 
-<p align="center">
-  <a href="https://github.com/Wakkatobakka/Omni-Player/releases"><img src="./assets/omni/download.png" width="46%" alt="Download Omni Player APK"></a>
-  <a href="#find-a-game"><img src="./assets/omni/game-guide.png" width="46%" alt="Find your game and the matching original files"></a>
-</p>
+Play original flip-phone, early iPhone, N-Gage, Zeebo, and Zune HD games on Android. Bring the matching game files, tap **Load Game**, and launch them from one library. Omni includes the compatibility bridges.
 
-<p align="center"><a href="#get-playing">Get playing</a> · <a href="#find-a-game">Find a game</a> · <a href="#see-it-running">See it running</a> · <a href="#setup-help">Setup help</a> · <a href="#why-omni">Why Omni</a></p>
+**94 titles · 96 editions · Android 11+ · ARM64 · Public beta 0.6.2**
 
-<p align="center"><strong>Android 11+ · ARM64 · Public beta</strong></p>
+**[Download the Android APK](https://github.com/Wakkatobakka/Omni-Player/releases)** · **[Find a game](https://wakkatobakka.github.io/#games)**
 
-**Omni Player supports 94 games** across flip phones, N-Gage, Zeebo, iPhone, and Zune HD. Bring the matching original files. The compatibility bridges are included.
+## One game, two phones
 
-**New in 0.6.2** · [Kingdom Hearts coded](./GAME_GUIDE.md#game-kingdom-hearts-coded) and [Devil May Cry: Dante × Vergil](./GAME_GUIDE.md#game-devil-may-cry-dante-x-vergil).
+![Two DOOM II RPG bridge-test captures. The BREW edition has a tall viewport with status icons along the bottom. The wider iPhone edition shows an assault rifle tutorial.](./assets/omni/showcase/doom-editions.webp)
+
+These are both *DOOM II RPG*. On the left is the BREW edition for the LG AX830. On the right is the iPhone edition. You can keep both in Omni. Each loads from its own original file and keeps its own saves.
+
+[BREW edition and files](./GAME_GUIDE.md#game-doom-ii-rpg) · [iPhone edition and files](https://github.com/Wakkatobakka/Apple-Bridge/blob/main/GAME_GUIDE.md#doom-ii-rpg)
 
 <a name="download-and-play"></a>
 
 ## Get playing
 
-<table>
-  <tr>
-    <td width="56%" valign="middle">
-      <p>
-        <a href="https://github.com/Wakkatobakka/Omni-Player/releases"><img src="./assets/omni/get-playing/install-omni.png" width="100%" alt="01 Install Omni — download the Android APK"></a><br>
-        <sub>Open Assets on the newest public beta and download the APK.</sub>
-      </p>
-      <p>
-        <a href="#find-a-game"><img src="./assets/omni/get-playing/find-a-game.png" width="100%" alt="02 Find a game — open the game guides"></a><br>
-        <sub>Get the matching original game file.</sub>
-      </p>
-      <p>
-        <a href="#load-a-game"><img src="./assets/omni/get-playing/load-and-play.png" width="100%" alt="03 Load and play — see the import and play steps"></a><br>
-        <sub>Open Omni and tap <strong>Load Game</strong>.</sub>
-      </p>
-    </td>
-    <td align="center" valign="middle">
-      <a name="game-library"></a>
-      <a href="./assets/omni/library-screenshot.jpg"><img src="./assets/omni/library-screenshot.jpg" width="210" alt="Omni Player's game library, showing Load Game and the game tiles"></a><br>
-      <sub>Game library</sub>
-    </td>
-  </tr>
-</table>
+1. **Install Omni.** Open **Assets** on the newest public beta and download the APK. If you already have Omni, install over your existing public build to keep your library and saves.
+2. **Find your edition.** The [game finder](https://wakkatobakka.github.io/#games) and the guides below identify the original files you need. Some games came out on several phones under the same name.
+3. <a name="game-library"></a>**Tap Load Game.** Select the matching files, let the import finish, then tap the tile in [your library](./assets/omni/library-screenshot.jpg).
+
 
 ## Find a game
 
-- **Flip phones, Zeebo, N-Gage, and Zune HD.** [Search the Public Pile by title](https://wakkatobakka.github.io/#games) or use the [Omni Game Guide](./GAME_GUIDE.md#choose-a-game).
-- **Early iPhone games.** Find the listed `.ipa` in the [Apple Bridge Game Guide](https://github.com/Wakkatobakka/Apple-Bridge/blob/main/GAME_GUIDE.md#choose-a-game) and load it directly in Omni. [Apple Bridge](https://github.com/Wakkatobakka/Apple-Bridge) is also available as a standalone player for Android.
-
-Each guide entry tells you which file to load and where it came from.
+- **Flip phones, N-Gage, Zeebo, and Zune HD.** The [Omni Game Guide](./GAME_GUIDE.md#choose-a-game) covers BREW, DoJa, DoCoMo STAR, J2ME, ExEn, plus classic N-Gage, N-Gage 2.0, Zeebo, and Zune HD releases.
+- **Early iPhone.** The [Apple Bridge Game Guide](https://github.com/Wakkatobakka/Apple-Bridge/blob/main/GAME_GUIDE.md#choose-a-game) identifies the original `.ipa` to import directly into Omni. [Apple Bridge](https://github.com/Wakkatobakka/Apple-Bridge) is also available on its own.
+- **Looking for a specific build?** The [supported editions list](./SUPPORTED_GAMES.txt) gives the platform, edition, and bridge version.
 
 ## See it running
 
-<p align="center">
-  <a href="https://wakkatobakka.github.io/videos/omni/ffvii-snowboarding.mp4"><img src="./assets/omni/showcase/ffvii-snowboarding.jpg" width="46%" alt="Watch Final Fantasy VII: Snowboarding running in Omni Player"></a>
-  <a href="https://wakkatobakka.github.io/videos/omni/resident-evil-genesis.mp4"><img src="./assets/omni/showcase/resident-evil-genesis.jpg" width="46%" alt="Watch Resident Evil: Genesis running in Omni Player"></a>
-</p>
+### Kingdom Hearts coded · DoCoMo STAR
 
-Tap a preview to watch. Game files: [Final Fantasy VII: Snowboarding](./GAME_GUIDE.md#game-final-fantasy-vii-snowboarding) (DoJa) · [Resident Evil: Genesis](./GAME_GUIDE.md#game-resident-evil-genesis) (BREW)
+![Sora and the Cheshire Cat in Wonderland. The English dialogue reads “When you’re small, everything else is big.”](./assets/omni/showcase/coded-wonderland.webp)
 
-| Mass Effect Infiltrator | GTA Vice City |
-| :---: | :---: |
-| https://github.com/user-attachments/assets/933bbbde-c75e-41d9-8a28-947e0a6763aa | https://github.com/user-attachments/assets/f69c9bd3-9a90-40e7-9d85-1a07151b5a22 |
-| [Game files](https://github.com/Wakkatobakka/Apple-Bridge/blob/main/GAME_GUIDE.md#mass-effect-infiltrator) | [Game files](https://github.com/Wakkatobakka/Apple-Bridge/blob/main/GAME_GUIDE.md#gta-vice-city) |
+[Yuvi and the Keitai recovery team](https://medium.com/@yuviapp/the-big-one-saving-kingdom-hearts-coded-from-keitai-jail-2ff715e4ea18) recovered the original phone game. The [openDoJa contributors](https://github.com/GrenderG/openDoJa) built the desktop STAR support.
 
-The iPhone clips were recorded in Apple Bridge. [More gameplay clips](https://wakkatobakka.github.io/#watch) · [Watch Sonic Jump](https://wakkatobakka.github.io/videos/omni/sonic-jump.mp4)
+In Omni you can play with local saves and editable touch controls. Omni’s own English patch is a separate, heavily AI-assisted effort. It covers menus, much of the early story, and subtitles for four movies. You can import translation updates from the game menu.
 
-Play with touch controls and haptics, or connect a Bluetooth controller and customize its mapping. Some iPhone game actions still use touch or tilt. For games with Omni-drawn controls, use **Edit layout** to move or resize buttons. Omni saves your layout per game, orientation, and control mode.
+[Watch the trailer](https://www.youtube.com/watch?v=YdY3tUiSXZU) · [Get the game and SD data ready](./GAME_GUIDE.md#game-kingdom-hearts-coded)
+
+### Devil May Cry: Dante × Vergil · BREW
+
+On the original keypad, **8** swings Dante’s sword, **9** fires his gun, **#** jumps, and **0** changes style. Omni lets you use that keypad or switch to labeled action buttons. Here’s the default key map next to the action controls from a gameplay recording.
+
+![Original keypad diagram with the four default attack and movement bindings, alongside cropped gameplay and the recorded touchscreen action layout.](./assets/omni/showcase/dante-controls.webp)
+
+[Find the matching BREW edition](./GAME_GUIDE.md#game-devil-may-cry-dante-x-vergil)
+
+### Play your way
+
+- **Touch and haptics.** In games with Omni-drawn controls, open **Edit layout** to move buttons or resize the D-pad and number pad. Omni remembers your layout for that game, orientation, and control mode.
+- **Bluetooth controllers.** Map the buttons and hide the touch overlay for controller-only play. Some iPhone actions still use the touchscreen or the phone’s tilt sensors.
+- **Portrait and landscape.** Set an orientation preference per game. Hiding the controls gives the picture more room while keeping its proportions.
+
+### A little thing about Oblivion
+
+Load the supported English J2ME edition of *The Elder Scrolls IV: Oblivion* and listen when the menu opens. The music is there. So are the combat sounds. The audio came from the Chinese Nokia N73 edition, and Omni applies the restoration when you import your English JAR. All you have to bring is that one file. [Oblivion game guide](./GAME_GUIDE.md#game-the-elder-scrolls-iv-oblivion)
+
+<details>
+<summary>More gameplay recordings</summary>
+
+- [Final Fantasy VII: Snowboarding](https://wakkatobakka.github.io/videos/omni/ffvii-snowboarding.mp4) · DoJa · [Game files](./GAME_GUIDE.md#game-final-fantasy-vii-snowboarding)
+- [Resident Evil: Genesis](https://wakkatobakka.github.io/videos/omni/resident-evil-genesis.mp4) · BREW · [Game files](./GAME_GUIDE.md#game-resident-evil-genesis)
+- [Sonic Jump](https://wakkatobakka.github.io/videos/omni/sonic-jump.mp4) · DoJa
+- [Mass Effect Infiltrator](https://github.com/user-attachments/assets/933bbbde-c75e-41d9-8a28-947e0a6763aa) and [GTA Vice City](https://github.com/user-attachments/assets/f69c9bd3-9a90-40e7-9d85-1a07151b5a22) · iPhone editions recorded in Apple Bridge
+
+[Browse the video collection](https://wakkatobakka.github.io/#watch)
+
+</details>
 
 ## Setup help
 
 <a name="load-a-game"></a>
 
-### Getting the right original files
+**Which file do I pick?** Follow your edition’s guide. Keep matching multi-file ZIP, RAR, or 7z archives together. Supported standalone JAR, EXN, `.n-gage`, and Zune HD `.zcp` files can be loaded directly. Use the complete original `.ipa` for iPhone games.
 
-- **Load a game.** Open Omni and tap **Load Game**, select the matching original file, and let the import finish. Then tap the game's tile in your library to play.
-- **Match the platform and edition.** The same title can have different versions for different phones. Follow the import notes in the guide for your game.
-- **Keep multi-file games together.** Load matching ZIP, RAR, or 7z game archives intact. Supported standalone JAR, EXN, `.n-gage`, and Zune HD `.zcp` files can be loaded directly. For iPhone games, import the complete original `.ipa`.
-- **ExEn and N-Gage first run.** Connect once so Omni can prepare the platform support, then Omni can reuse those files offline. For offline ExEn setup, supply the original EXEN-V2 Emulator ZIP.
+**Installing the APK.** Android may ask you to allow installs from the browser or file manager that opened it.
+
+**First run for ExEn or N-Gage.** Connect once so Omni can prepare the platform support. Omni can reuse it offline afterward. For offline ExEn setup, supply the original EXEN-V2 Emulator ZIP.
 
 <a name="public-betas-and-update-history"></a>
 
-### Updates and bug reports
+**Updates and testing.** [Releases](https://github.com/Wakkatobakka/Omni-Player/releases) has APKs, changes, and component notices. I personally test each included game through its tutorial and into the first level, often further. My [playthrough log](https://wakkatobakka.github.io/playthroughs/) shows how far I’ve gotten.
 
-**Updating?** Install over your existing public build to keep your library and saves. Android may ask you to allow installation from the browser or file manager you used to open the APK.
-
-The [Releases page](https://github.com/Wakkatobakka/Omni-Player/releases) has the public beta APKs, bridge versions, changes, and component notices for each build. GitHub labels these builds as prereleases.
-
-I personally test each included game through its tutorial and into the first level, often further. Later bugs and progression issues may still turn up.
-
-If a game breaks or the layout looks wrong, [open an issue](https://github.com/Wakkatobakka/Omni-Player/issues) with the game and edition, Omni version, Android device, and what happened. A saved report or short recording helps.
+**Something broke?** [Open an issue](https://github.com/Wakkatobakka/Omni-Player/issues) with the game and edition, Omni version, Android device, and what happened. A saved report or short recording helps.
 
 <a name="why-im-doing-this"></a>
 
@@ -101,6 +99,6 @@ I just think old things are neat. Getting other people playing these games is pa
 
 ## Credits and notices
 
-You supply the matching original game files. The game guides distinguish confirmed sources, matching listings, and missing information. Original games, preserved files, translations, and runtime components retain their respective ownership and credits.
+The game guides credit the people who recovered, preserved, and translated each edition and document where the original files came from. Games, translations, and runtime components retain their respective ownership and credits.
 
-See the [repository notices](./THIRD_PARTY_NOTICES.txt), the notices in each release, and the [artwork and typography credits](./assets/omni/ARTWORK_NOTES.txt).
+[Third-party notices](./THIRD_PARTY_NOTICES.txt) · [Artwork, captures, and typography](./assets/omni/ARTWORK_NOTES.txt)
