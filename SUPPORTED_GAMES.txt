@@ -1,6 +1,6 @@
-OMNI PLAYER 0.6.1 — SUPPORTED GAMES
+OMNI PLAYER 0.6.2 — SUPPORTED GAMES
 
-92 titles across 94 edition entries.
+94 titles across 96 edition entries.
 
 Players supply the matching original game files. Install the Omni update, then choose Load Game.
 
@@ -25,6 +25,7 @@ DDR SA — J2ME — Bridge 0.7.0
 Dead Rising — J2ME — Bridge 0.1.2
 Dead Space — iOS — Bridge 0.0.2
 Devil May Cry 4: Refrain — iOS — Bridge 0.0.4
+Devil May Cry: Dante × Vergil — BREW · English — Bridge 0.1.8
 Devil May Cry: Deadshot — DoJa · English — Bridge 0.1.5
 Digital Devil Story: Megami Tensei — J2ME · English — Bridge 0.1.3
 Dirge of Cerberus: Lost Episode — DoJa · English patch — Bridge 0.3.2
@@ -37,7 +38,7 @@ Dragon Island — BREW · English — Bridge 0.1.2
 Dragon Sword — BREW · English — Bridge 0.1.2
 Driv3r — BREW — Bridge 0.1.5
 Duke Nukem 3D — BREW — Bridge 0.1.3
-Dungeon Hunter II — iOS — Bridge 0.0.2
+Dungeon Hunter II — iOS — Bridge 0.0.3
 Earthworm Jim: Special Edition — BREW · English — Bridge 0.1.2
 Final Fantasy VII: Snowboarding — DoJa · English — Bridge 0.1.4
 Flappy Bird — iOS — Bridge 0.0.5
@@ -46,6 +47,7 @@ God of War: Betrayal — J2ME · Multilingual — Bridge 0.1.4
 GTA Vice City — iOS — Bridge 0.0.4
 Hexic — Zune HD — Bridge 0.0.6
 Infinity Blade II — iOS — Bridge 0.0.1
+Kingdom Hearts coded — DoCoMo STAR — Bridge 0.1.27
 Kingdom Hearts V CAST — BREW · English — Bridge 0.1.3
 Lost in Blue Mobile — DoJa · Japanese — Bridge 0.1.3
 Mass Effect Galaxy — iOS · English — Bridge 0.0.16
