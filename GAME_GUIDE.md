@@ -4,7 +4,7 @@
 
 Find your game, choose the edition listed below, then open **Omni → Load Game** and select the matching original. Omni includes the compatibility bridges. You supply the original game files.
 
-[Get Omni Player](https://github.com/Wakkatobakka/Omni-Player/releases) · [Search the Public Pile](https://wakkatobakka.github.io/#games) · [Setup and help](README.md)
+[Get Omni Player](https://github.com/Wakkatobakka/Omni-Player/releases) · [Choose a game](#choose-a-game) · [Setup and help](README.md) · [Browse more games](https://wakkatobakka.github.io/#games)
 
 **Looking for iPhone games?** Use the [Apple Bridge Game Guide](https://github.com/Wakkatobakka/Apple-Bridge/blob/main/GAME_GUIDE.md#choose-a-game) to find the matching original IPA, then load it in Omni.
 
@@ -22,20 +22,20 @@ The Internet Archive mirror downloads the listed file directly. Use the source s
 | [Ashen](#game-ashen) | N-Gage · Classic N-Gage edition | [Download RAR](https://archive.org/download/ngagecrackedgamescollection/N-Gage%20cracked%20games%20collection.rar/N-Gage%20cracked%20games%20collection%2FAshen.rar)<br>[Internet Archive mirror](https://archive.org/download/omni-public-pile/Ashen.rar) |
 | [Baldur's Gate](#game-baldur-s-gate) | J2ME · Sorrent · English · v1.0.0 · 176×208 | [Download matching JAR](https://archive.org/download/HugeJavaMobileGameDump/Huge%20Java%20Mobile%20Game%20Dump%20%28mastiwap%20dir%204%29.zip/Samsung%20Games%2FSamsung%20%28240x320%29%20Jar%20Games%2FBaldurs_Gate-j2me-samsung-%28240x320%29%20-%20Mastiwap.Com.jar)<br>[Internet Archive mirror](https://archive.org/download/omni-public-pile/BaldursGate-176.jar) |
 | [Banjo-Kazooie: Grunty’s Revenge Missions](#game-banjo-kazooie-grunty-s-revenge-missions) | ExEn · English | [Choose ExEn download](https://www.myabandonware.com/game/banjo-kazooie-grunty-s-revenge-missions-yz7)<br>[Internet Archive mirror](https://archive.org/download/omni-public-pile/Banjo-Kazooie-Grunty-s-Revenge-Missions_ExEn_EN.exn) |
-| [Biohazard: The Episodes](#game-biohazard-the-episodes) | DoJa · Japanese · offline edition | [Keitai World Launcher entry](https://wakkatobakka.github.io/doja-archive/games/biohazard-the-episodes--76526ae6/index.html)<br>[Internet Archive mirror](https://archive.org/download/omni-public-pile/Biohazard_The_Episodes_doja_Offline.zip) |
+| [Biohazard: The Episodes](#game-biohazard-the-episodes) | DoJa · Japanese · offline edition | [Keitai World Launcher](https://keitaiarchive.org/downloads.html)<br>[Internet Archive mirror](https://archive.org/download/omni-public-pile/Biohazard_The_Episodes_doja_Offline.zip) |
 | [BioShock 3D](#game-bioshock-3d) | BREW · English · 176 BREW build | [Download RAR](https://archive.org/download/qualcomm-brew-games/Qualcomm%20BREW%20Games.zip/brew2010%2FBioShock3D_176.rar)<br>[Internet Archive mirror](https://archive.org/download/omni-public-pile/BioShock3D_176.rar) |
 | [Bounce Boing Voyage](#game-bounce-boing-voyage) | N-Gage 2.0 · Nokia 5320 compatibility profile | [Download .n-gage](https://archive.org/download/Dance.Fabulous.nGage/N-Gage%202.0/Games/Full/Bounce.Boing.Voyage.n-gage)<br>[Internet Archive mirror](https://archive.org/download/omni-public-pile/Bounce.Boing.Voyage.n-gage) |
 | [Brothers in Arms](#game-brothers-in-arms) | BREW · 240-screen BREW edition | [Download RAR](https://archive.org/download/qualcomm-brew-games/Qualcomm%20BREW%20Games.zip/brew2010%2FBIA240.rar)<br>[Internet Archive mirror](https://archive.org/download/omni-public-pile/BIA240.rar) |
-| [Chokkan Crash](#game-chokkan-crash) | DoJa · Japanese | [Keitai World Launcher entry](https://wakkatobakka.github.io/doja-archive/games/chokkan-crash-bandicoot--881af37b/index.html)<br>[Internet Archive mirror](https://archive.org/download/omni-public-pile/Chokkan_Crash_Bandicoot_doja.zip) |
+| [Chokkan Crash](#game-chokkan-crash) | DoJa · Japanese | [Keitai World Launcher](https://keitaiarchive.org/downloads.html)<br>[Internet Archive mirror](https://archive.org/download/omni-public-pile/Chokkan_Crash_Bandicoot_doja.zip) |
 | [Contra 4 Redux](#game-contra-4-redux) | BREW · English | [Choose English BREW download](https://www.myabandonware.com/game/contra-4-wdz)<br>[Internet Archive mirror](https://archive.org/download/omni-public-pile/Contra-4_BREW_EN.zip) |
 | [Crash Bandicoot](#game-crash-bandicoot) | ExEn · English · original v1.9 | [Choose ExEn download](https://www.myabandonware.com/game/crash-bandicoot-yy7)<br>[Internet Archive mirror](https://archive.org/download/omni-public-pile/Crash-Bandicoot_ExEn_EN.exn) |
 | [Crash Nitro Kart](#game-crash-nitro-kart) | N-Gage · Classic N-Gage edition | [Download RAR](https://archive.org/download/ngagecrackedgamescollection/N-Gage%20cracked%20games%20collection.rar/N-Gage%20cracked%20games%20collection%2FCrash%20Nitro%20Kart.rar)<br>[Internet Archive mirror](https://archive.org/download/omni-public-pile/Crash%20Nitro%20Kart.rar) |
 | [DDR SA](#game-ddr-sa) | J2ME · Original v0.4 · boxon · 2006 | [Download JAR from boxon](https://kumisuke.jp/boxon/gamessa/ddrsa/DDRSA.jar)<br>[Internet Archive mirror](https://archive.org/download/omni-public-pile/DDRSA.jar) |
 | [Dead Rising](#game-dead-rising) | J2ME · v1.0.1 · 176×208 | [Choose 2 MB J2ME bundle](https://www.myabandonware.com/game/dead-rising-wc4)<br>[Internet Archive mirror](https://archive.org/download/omni-public-pile/DeadRising.jar) |
-| [DeadShot](#game-deadshot) | DoJa · English · Devil May Cry: DeadShot | [Keitai World Launcher entry](https://wakkatobakka.github.io/doja-archive/games/devil-may-cry-deadshot--ae689f62/index.html)<br>[Internet Archive mirror](https://archive.org/download/omni-public-pile/Devil_May_Cry_Deadshot_doja.zip) |
+| [DeadShot](#game-deadshot) | DoJa · English · Devil May Cry: DeadShot | [Keitai World Launcher](https://keitaiarchive.org/downloads.html)<br>[Internet Archive mirror](https://archive.org/download/omni-public-pile/Devil_May_Cry_Deadshot_doja.zip) |
 | [Devil May Cry: Dante × Vergil](#game-devil-may-cry-dante-x-vergil) | BREW · English · 240 × 400 | Matching inner BREW ZIP<br>[Internet Archive mirror](https://archive.org/download/omni-public-pile/Devil%20May%20Cry%20-%20Dante%20x%20Vergil.zip) |
 | [Digital Devil Story: Megami Tensei](#game-digital-devil-story-megami-tensei) | J2ME · English | [Choose English J2ME](https://www.myabandonware.com/game/digital-devil-story-megami-tensei-9sz)<br>[Internet Archive mirror](https://archive.org/download/omni-public-pile/Digital-Devil-Story-Megami-Tensei_J2ME_EN.jar) |
-| [Dirge of Cerberus: Lost Episode](#game-dirge-of-cerberus-lost-episode) | DoJa · English patch · complete English 1.0 package | [Keitai World Launcher entry](https://wakkatobakka.github.io/doja-archive/games/final-fantasy-7-dirge-of-cerberus-lost-episode--d29675e2/index.html)<br>[Internet Archive mirror](https://archive.org/download/omni-public-pile/Dirge_of_Cerberus_Lost_Episode_English_1.0.zip) |
+| [Dirge of Cerberus: Lost Episode](#game-dirge-of-cerberus-lost-episode) | DoJa · English patch · complete English 1.0 package | [Keitai World Launcher](https://keitaiarchive.org/downloads.html)<br>[Internet Archive mirror](https://archive.org/download/omni-public-pile/Dirge_of_Cerberus_Lost_Episode_English_1.0.zip) |
 | [DOOM II RPG](#game-doom-ii-rpg) | BREW · English · LG AX830 | [Download ZIP](https://archive.org/download/qualcomm-brew-games/Qualcomm%20BREW%20Games.zip/brew2018%2Fd2rp.zip)<br>[Internet Archive mirror](https://archive.org/download/omni-public-pile/d2rp.zip) |
 | [DOOM RPG](#game-doom-rpg) | BREW · English | [Download ZIP](https://archive.org/download/doomrpg_brew/doomrpg.zip)<br>[Internet Archive mirror](https://archive.org/download/omni-public-pile/doomrpg.zip) |
 | [Dragon Island](#game-dragon-island) | BREW · English · Macrospace v1.0.2 · 240×320 | [Download RAR](https://archive.org/download/qualcomm-brew-games/Qualcomm%20BREW%20Games.zip/brew2010%2FDragonIsland_320.rar)<br>[Internet Archive mirror](https://archive.org/download/omni-public-pile/DragonIsland_320.rar) |
@@ -43,16 +43,16 @@ The Internet Archive mirror downloads the listed file directly. Use the source s
 | [Driv3r](#game-driv3r) | BREW · BREW edition | [Download RAR](https://archive.org/download/qualcomm-brew-games/Qualcomm%20BREW%20Games.zip/brew2010%2FDriv3r.rar)<br>[Internet Archive mirror](https://archive.org/download/omni-public-pile/Driv3r.rar) |
 | [Duke Nukem 3D](#game-duke-nukem-3d) | BREW · BREW edition | [Download RAR](https://archive.org/download/qualcomm-brew-games/Qualcomm%20BREW%20Games.zip/brew2010%2FDukeNukem3D_114.rar)<br>[Internet Archive mirror](https://archive.org/download/omni-public-pile/DukeNukem3D_114.rar) |
 | [Earthworm Jim: Special Edition](#game-earthworm-jim-special-edition) | BREW · English | [Choose English BREW download](https://www.myabandonware.com/game/earthworm-jim-special-edition-wa0)<br>[Internet Archive mirror](https://archive.org/download/omni-public-pile/Earthworm-Jim-Special-Edition_BREW_EN.zip) |
-| [Final Fantasy VII: Snowboarding](#game-final-fantasy-vii-snowboarding) | DoJa · English · offline edition | [Keitai World Launcher entry](https://wakkatobakka.github.io/doja-archive/games/final-fantasy-7-snowboarding--9d7097ec/index.html)<br>[Internet Archive mirror](https://archive.org/download/omni-public-pile/FFVII_Snowboarding_English_Offline.zip) |
+| [Final Fantasy VII: Snowboarding](#game-final-fantasy-vii-snowboarding) | DoJa · English · offline edition | [Keitai World Launcher](https://keitaiarchive.org/downloads.html)<br>[Internet Archive mirror](https://archive.org/download/omni-public-pile/FFVII_Snowboarding_English_Offline.zip) |
 | [God of War: Betrayal](#game-god-of-war-betrayal) | J2ME · Nokia 352×416 · v1.4.58 · 6 languages | [Download multi-edition ZIP](https://archive.org/download/j2me-hipnosis/God%20of%20War%20-%20Betrayal.zip)<br>[Internet Archive mirror](https://archive.org/download/omni-public-pile/God%20of%20War%20-%20Betrayal%20%5B1.4.58%5D%20%5BLockedRes%5D%20%5B352x416%5D%20%5BEn%2CFr%2CEs%2CDe%2CIt%2CPt%5D.jar) |
 | [Hexic](#game-hexic) | Zune HD | [Download hexic.zip](https://archive.org/download/zune-hd-official-apps-unpacked/hexic.zip)<br>[Internet Archive mirror](https://archive.org/download/omni-public-pile/hexic.zip) |
 | [Kingdom Hearts coded](#game-kingdom-hearts-coded) | DoCoMo STAR · Original Japanese release · recovered STAR game and SD data | [Keitai World Launcher](https://keitaiarchive.org/downloads.html) and recovered SD data<br>[Omni-ready ZIP (Internet Archive)](https://archive.org/download/omni-public-pile/Kingdom_Hearts_Coded_STAR_and_SD.zip) |
 | [Kingdom Hearts V CAST](#game-kingdom-hearts-v-cast) | BREW · English · recovered chapters | [Download ZIP from Drive](https://drive.usercontent.google.com/download?id=15vA80gl_MJCKEUyAm8aFytDU8vwz0KiM&export=download)<br>[Internet Archive mirror](https://archive.org/download/omni-public-pile/khvc_original.zip) |
-| [Lost in Blue Mobile](#game-lost-in-blue-mobile) | DoJa · Japanese · Marina & Riku · Patched | [Keitai World Launcher entry](https://wakkatobakka.github.io/doja-archive/games/lost-in-blue-mobile-marina-riku-hen--a9ceb499/index.html)<br>[Internet Archive mirror](https://archive.org/download/omni-public-pile/Lost_in_Blue_Mobile_-_Marina___Riku-hen_doja.7z) |
+| [Lost in Blue Mobile](#game-lost-in-blue-mobile) | DoJa · Japanese · Marina & Riku · Patched | [Keitai World Launcher](https://keitaiarchive.org/downloads.html)<br>[Internet Archive mirror](https://archive.org/download/omni-public-pile/Lost_in_Blue_Mobile_-_Marina___Riku-hen_doja.7z) |
 | [Mega Man: Rush Marine](#game-mega-man-rush-marine) | BREW · English · v1.1.11 | [Choose BREW 1.1.11](https://www.myabandonware.com/game/mega-man-rush-marine-vw9)<br>[Internet Archive mirror](https://archive.org/download/omni-public-pile/Mega-Man-Rush-Marine_BREW_EN_Capcom-1111.zip) |
 | [Metal Gear Solid Mobile](#game-metal-gear-solid-mobile) | BREW · English · US full game | [Download US BREW ZIP](https://archive.org/download/mgsmobile_us_full_unsigned/mgsmobile_us_full_unsigned.zip)<br>[Internet Archive mirror](https://archive.org/download/omni-public-pile/mgsmobile_us_full_unsigned.zip) |
-| [Monster Hunter i](#game-monster-hunter-i) | DoJa · English patch and Japanese · one title with two language editions | [Keitai World Launcher entry](https://wakkatobakka.github.io/doja-archive/games/monster-hunter-i-for-sh--c05e73b0/index.html)<br>Internet Archive mirror · [English](https://archive.org/download/omni-public-pile/ENGLISH_PATCH__Monster_Hunter_i_for_SH_doja.zip) · [Japanese](https://archive.org/download/omni-public-pile/Monster_Hunter_i_for_SH_doja.zip) |
-| [Mushihimesama Gaiden](#game-mushihimesama-gaiden) | DoJa · Japanese | [Keitai World Launcher entry](https://wakkatobakka.github.io/doja-archive/games/mushihimesama-gaiden--aa7c5a9c/index.html)<br>[Internet Archive mirror](https://archive.org/download/omni-public-pile/Mushihimesama_Gaiden_doja.zip) |
+| [Monster Hunter i](#game-monster-hunter-i) | DoJa · English patch and Japanese · one title with two language editions | [Keitai World Launcher](https://keitaiarchive.org/downloads.html)<br>Internet Archive mirror · [English](https://archive.org/download/omni-public-pile/ENGLISH_PATCH__Monster_Hunter_i_for_SH_doja.zip) · [Japanese](https://archive.org/download/omni-public-pile/Monster_Hunter_i_for_SH_doja.zip) |
+| [Mushihimesama Gaiden](#game-mushihimesama-gaiden) | DoJa · Japanese | [Keitai World Launcher](https://keitaiarchive.org/downloads.html)<br>[Internet Archive mirror](https://archive.org/download/omni-public-pile/Mushihimesama_Gaiden_doja.zip) |
 | [Mutant Alert](#game-mutant-alert) | ExEn · English · v1.2 | [Choose ExEn download](https://www.myabandonware.com/game/mutant-alert-yym)<br>[Internet Archive mirror](https://archive.org/download/omni-public-pile/Mutant-Alert_ExEn_EN.exn) |
 | [Need for Speed Carbon](#game-need-for-speed-carbon) | Zeebo / BREW · Portuguese (Brazil) · Domine a Cidade | [Download Zeebo ZIP](https://archive.org/download/zeebo-arquivista/Need%20For%20Speed%20-%20Carbon%20-%20Domine%20a%20Cidade.zip)<br>[Internet Archive mirror](https://archive.org/download/omni-public-pile/Need%20For%20Speed%20-%20Carbon%20-%20Domine%20a%20Cidade.zip) |
 | [Nowhere](#game-nowhere) | J2ME · English · Sony Ericsson K790 · v01.00.05 | [Choose Sony Ericsson K790](https://www.myabandonware.com/game/nowhere-w3p)<br>[Internet Archive mirror](https://archive.org/download/omni-public-pile/Nowhere_J2ME_EN_v010005-Sony-Ericsson-K790.jar) |
@@ -64,10 +64,10 @@ The Internet Archive mirror downloads the listed file directly. Use the source s
 | [Resident Evil: Degeneration](#game-resident-evil-degeneration) | N-Gage 2.0 · Nokia 5320 compatibility profile | [Download .n-gage](https://archive.org/download/Dance.Fabulous.nGage/N-Gage%202.0/Games/Full/Resident.Evil.Degeneration.n-gage)<br>[Internet Archive mirror](https://archive.org/download/omni-public-pile/Resident.Evil.Degeneration.n-gage) |
 | [Resident Evil: Genesis](#game-resident-evil-genesis) | BREW · English | [Download RAR](https://archive.org/download/qualcomm-brew-games/Qualcomm%20BREW%20Games.zip/brew2010%2FREGenesis.rar)<br>[Internet Archive mirror](https://archive.org/download/omni-public-pile/REGenesis.rar) |
 | [Resident Evil: Uprising](#game-resident-evil-uprising) | J2ME · Glu Mobile · v1.0.0 · English · 240×320 | [Choose Phoneky JAR](https://mobile.phoneky.com/games/?s=download&id=j4j23480)<br>[Internet Archive mirror](https://archive.org/download/omni-public-pile/residentev_3lwb4anw.jar) |
-| [Rockman: Great Adventure on 5 Islands](#game-rockman-great-adventure-on-5-islands) | DoJa · English patch · Localized | [Keitai World Launcher entry](https://wakkatobakka.github.io/doja-archive/games/rockman-dash-great-adventure-on-5-islands--ad429f85/index.html)<br>[Internet Archive mirror](https://archive.org/download/omni-public-pile/ENGLISH_PATCH-Localized__Rockman_DASH__Great_Adventure_on_5_Islands_doja.zip) |
+| [Rockman: Great Adventure on 5 Islands](#game-rockman-great-adventure-on-5-islands) | DoJa · English patch · Localized | [Keitai World Launcher](https://keitaiarchive.org/downloads.html)<br>[Internet Archive mirror](https://archive.org/download/omni-public-pile/ENGLISH_PATCH-Localized__Rockman_DASH__Great_Adventure_on_5_Islands_doja.zip) |
 | [Rolling with Katamari](#game-rolling-with-katamari) | BREW · English | [Download BREW RAR](https://archive.org/download/qualcomm-brew-games/Qualcomm%20BREW%20Games.zip/brew2010%2FKatamari.rar)<br>[Internet Archive mirror](https://archive.org/download/omni-public-pile/Katamari.rar) |
 | [Silent Hill: Orphan](#game-silent-hill-orphan) | J2ME · 240×320 · six original languages | [Get silenthill.jar](https://www.mediafire.com/file/27xqe2zxd01caj5/silenthill.jar/file)<br>[Internet Archive mirror](https://archive.org/download/omni-public-pile/silenthill.jar) |
-| [Sonic Jump](#game-sonic-jump) | DoJa · English patch | [Keitai World Launcher entry](https://wakkatobakka.github.io/doja-archive/games/sonic-jump--48b3c9a0/index.html)<br>[Internet Archive mirror](https://archive.org/download/omni-public-pile/ENGLISH_PATCH__Sonic_Jump_doja.zip) |
+| [Sonic Jump](#game-sonic-jump) | DoJa · English patch | [Keitai World Launcher](https://keitaiarchive.org/downloads.html)<br>[Internet Archive mirror](https://archive.org/download/omni-public-pile/ENGLISH_PATCH__Sonic_Jump_doja.zip) |
 | [Sonic N](#game-sonic-n) | N-Gage · Classic N-Gage edition | [Download RAR](https://archive.org/download/ngagecrackedgamescollection/N-Gage%20cracked%20games%20collection.rar/N-Gage%20cracked%20games%20collection%2FSonicN.rar)<br>[Internet Archive mirror](https://archive.org/download/omni-public-pile/SonicN.rar) |
 | [South Park](#game-south-park) | ExEn · English · 13 original minigames | [Choose ExEn download](https://www.myabandonware.com/game/south-park-yyu)<br>[Internet Archive mirror](https://archive.org/download/omni-public-pile/South-Park_ExEn_EN.exn) |
 | [Space Battle 2](#game-space-battle-2) | Zune HD · English | [Download space_battle_2.zip](https://archive.org/download/zune-hd-official-apps-unpacked/space_battle_2.zip)<br>[Internet Archive mirror](https://archive.org/download/omni-public-pile/space_battle_2.zip) |
@@ -166,8 +166,9 @@ SHA-256: `4f37d6ceab62427d99f0b365985d89763a72b62a988c6d9cd5c8c1e921c5f153`
 - Platform: DoJa
 - Edition: Japanese · offline edition
 - Files: `Biohazard_The_Episodes_doja.zip` · **Offline** variant
-- Source: [Keitai World Launcher entry](https://wakkatobakka.github.io/doja-archive/games/biohazard-the-episodes--76526ae6/index.html)
+- Source: [Keitai World Launcher](https://keitaiarchive.org/downloads.html)
 - [Internet Archive mirror](https://archive.org/download/omni-public-pile/Biohazard_The_Episodes_doja_Offline.zip)
+- Game record: [DoJa archive record](https://wakkatobakka.github.io/doja-archive/games/biohazard-the-episodes--76526ae6/index.html)
 - Source status: In Keitai World Launcher, select `Biohazard The Episodes`.
 - Import: Use **Offline**. Keep its JAR, JAM and scratchpad together in the ZIP.
 
@@ -214,8 +215,9 @@ SHA-256: `4f37d6ceab62427d99f0b365985d89763a72b62a988c6d9cd5c8c1e921c5f153`
 - Platform: DoJa
 - Edition: Japanese
 - Files: `Chokkan_Crash_Bandicoot_doja.zip` · **Original** variant
-- Source: [Keitai World Launcher entry](https://wakkatobakka.github.io/doja-archive/games/chokkan-crash-bandicoot--881af37b/index.html)
+- Source: [Keitai World Launcher](https://keitaiarchive.org/downloads.html)
 - [Internet Archive mirror](https://archive.org/download/omni-public-pile/Chokkan_Crash_Bandicoot_doja.zip)
+- Game record: [DoJa archive record](https://wakkatobakka.github.io/doja-archive/games/chokkan-crash-bandicoot--881af37b/index.html)
 - Source status: In Keitai World Launcher, select `Chokkan Crash Bandicoot`.
 - Import: Use **Original** and load the complete DoJa ZIP.
 
@@ -273,8 +275,14 @@ SHA-256: `24a5132d74934da520c31dbdfcb31e434675fc8f4671daa95cb7050def9078c8`
 - [Internet Archive mirror](https://archive.org/download/omni-public-pile/DDRSA.jar)
 - Source status: The source file matches the saved Omni original.
 - Import: Load the original `DDRSA.jar`. Omni supplies the original Ni-hao! starter-song content automatically and includes the separately identified Night Shift and Pocket Circuit bridge compositions. No separate starter-song setup is required.
-- Add-on tracks: [Download the DDR SA track packs](https://wakkatobakka.github.io/#game-ddr-sa). Open DDR SA in Omni Player, tap **Import ZIP**, and select the downloaded ZIP intact.
 - Credits: boxon created the original game; TAM Music Factory supplied the original sample MIDI. Wakka's bridge restoration and added compositions are identified separately.
+
+### Optional track packs
+
+- [Expansion 01 (.zip)](https://wakkatobakka.github.io/assets/DDR_SA_Expansion_01_v1.0.zip) — Bit Parade, Golden Hour, Magnet Crush, and Redline Relay
+- [Side B / Voltage (.zip)](https://wakkatobakka.github.io/assets/DDR_SA_Side_B_Voltage_Track_Pack_v1.0.zip) — Side B at 2 AM and Voltage Breaker
+
+Open DDR SA in Omni Player, tap **Import ZIP**, and select the downloaded ZIP intact.
 
 ## Dead Rising
 <a name="game-dead-rising"></a>
@@ -302,8 +310,9 @@ SHA-256: `53049d6a72c6501869d45fa80d6b69fbd4d12dba5b3ec6363ac58e8580209a6f`
 - Platform: DoJa
 - Edition: English · Devil May Cry: DeadShot
 - Files: `Devil_May_Cry_Deadshot_doja.zip`
-- Source: [Keitai World Launcher entry](https://wakkatobakka.github.io/doja-archive/games/devil-may-cry-deadshot--ae689f62/index.html)
+- Source: [Keitai World Launcher](https://keitaiarchive.org/downloads.html)
 - [Internet Archive mirror](https://archive.org/download/omni-public-pile/Devil_May_Cry_Deadshot_doja.zip)
+- Game record: [DoJa archive record](https://wakkatobakka.github.io/doja-archive/games/devil-may-cry-deadshot--ae689f62/index.html)
 - Source status: In Keitai World Launcher, select `Devil May Cry Deadshot`.
 - Import: Load the whole ZIP with JAR, JAM and scratchpad.
 - Credits: [Individual bridge notes and credits](https://github.com/Wakkatobakka/DeadShot-Bridge)
@@ -340,8 +349,9 @@ SHA-256: `53049d6a72c6501869d45fa80d6b69fbd4d12dba5b3ec6363ac58e8580209a6f`
 - Platform: DoJa
 - Edition: English patch · complete English 1.0 package
 - Files: Complete English 1.0 package with game JAR, JAM, scratchpad and all 15 SD chapter JARs.
-- Source: [Keitai World Launcher entry](https://wakkatobakka.github.io/doja-archive/games/final-fantasy-7-dirge-of-cerberus-lost-episode--d29675e2/index.html)
+- Source: [Keitai World Launcher](https://keitaiarchive.org/downloads.html)
 - [Internet Archive mirror](https://archive.org/download/omni-public-pile/Dirge_of_Cerberus_Lost_Episode_English_1.0.zip)
+- Game record: [DoJa archive record](https://wakkatobakka.github.io/doja-archive/games/final-fantasy-7-dirge-of-cerberus-lost-episode--d29675e2/index.html)
 - Source status: In Keitai World Launcher, select `[ENGLISH PATCH] Final Fantasy 7 - Dirge of Cerberus - Lost Episode`.
 - Import: Get the **English Patch** game download and its **SD Card Data**. Keep the game files and all chapters in one ZIP for Omni. If the SD data comes separately, place the chapter JARs in an `sd/` folder in the ZIP. Load the complete ZIP in Omni.
 - Credits: [Individual bridge notes and credits](https://github.com/Wakkatobakka/Dirge-Bridge)
@@ -445,8 +455,9 @@ SHA-256: `59ed43fcf04339a441b010ed66f87d15df58942bba3a2c32ffae65f1f9c19bf5`
 - Platform: DoJa
 - Edition: English · offline edition
 - Files: English-patched **Offline** download containing `game-offline-english.jar`, `game-offline-english.jam` and `game-offline-english.sp`.
-- Source: [Keitai World Launcher entry](https://wakkatobakka.github.io/doja-archive/games/final-fantasy-7-snowboarding--9d7097ec/index.html)
+- Source: [Keitai World Launcher](https://keitaiarchive.org/downloads.html)
 - [Internet Archive mirror](https://archive.org/download/omni-public-pile/FFVII_Snowboarding_English_Offline.zip)
+- Game record: [DoJa archive record](https://wakkatobakka.github.io/doja-archive/games/final-fantasy-7-snowboarding--9d7097ec/index.html)
 - Source status: In Keitai World Launcher, select `[ENGLISH PATCH] Final Fantasy VII Snowboarding`.
 - Import: Choose the English Patch entry’s **Offline** variant. Keep all three files together and load the ZIP.
 - Credits: [Individual bridge notes and credits](https://github.com/Wakkatobakka/FFVII-Snowboarding-Bridge)
@@ -538,8 +549,9 @@ Copy `Kingdom_Hearts_Coded_STAR_and_SD.zip` to Android. In Omni Player, tap **Lo
 - Platform: DoJa
 - Edition: Japanese · Marina & Riku · Patched
 - Files: `Lost_in_Blue_Mobile_-_Marina___Riku-hen_doja.7z` · **Patched** variant
-- Source: [Keitai World Launcher entry](https://wakkatobakka.github.io/doja-archive/games/lost-in-blue-mobile-marina-riku-hen--a9ceb499/index.html)
+- Source: [Keitai World Launcher](https://keitaiarchive.org/downloads.html)
 - [Internet Archive mirror](https://archive.org/download/omni-public-pile/Lost_in_Blue_Mobile_-_Marina___Riku-hen_doja.7z)
+- Game record: [DoJa archive record](https://wakkatobakka.github.io/doja-archive/games/lost-in-blue-mobile-marina-riku-hen--a9ceb499/index.html)
 - Source status: In Keitai World Launcher, select `Lost in Blue Mobile - Marina & Riku-hen`.
 - Import: Use the **Patched** variant. Keep the JAR, JAM and scratchpad together. Load the complete 7z from the launcher, or keep the Patched folder’s files together in a ZIP.
 
@@ -575,8 +587,9 @@ Copy `Kingdom_Hearts_Coded_STAR_and_SD.zip` to Android. In Omni Player, tap **Lo
 - Platform: DoJa
 - Edition: English patch and Japanese · one title with two language editions
 - Files: `ENGLISH_PATCH__Monster_Hunter_i_for_SH_doja.zip` for English or `Monster_Hunter_i_for_SH_doja.zip` for Japanese.
-- Source: [Keitai World Launcher entry](https://wakkatobakka.github.io/doja-archive/games/monster-hunter-i-for-sh--c05e73b0/index.html)
+- Source: [Keitai World Launcher](https://keitaiarchive.org/downloads.html)
 - Internet Archive mirror · [English](https://archive.org/download/omni-public-pile/ENGLISH_PATCH__Monster_Hunter_i_for_SH_doja.zip) · [Japanese](https://archive.org/download/omni-public-pile/Monster_Hunter_i_for_SH_doja.zip)
+- Game record: [DoJa archive record](https://wakkatobakka.github.io/doja-archive/games/monster-hunter-i-for-sh--c05e73b0/index.html)
 - Source status: In Keitai World Launcher, select `[ENGLISH PATCH] Monster Hunter i for SH` or `Monster Hunter i for SH`.
 - Import: For English, choose the **English Patch** entry. For Japanese, use the **Sideloadable** variant. Load the complete DoJa archive. Omni groups the two editions under one game.
 
@@ -587,8 +600,9 @@ Copy `Kingdom_Hearts_Coded_STAR_and_SD.zip` to Android. In Omni Player, tap **Lo
 - Platform: DoJa
 - Edition: DoJa · Japanese
 - Files: `Mushihimesama_Gaiden_doja.zip`
-- Source: [Keitai World Launcher entry](https://wakkatobakka.github.io/doja-archive/games/mushihimesama-gaiden--aa7c5a9c/index.html)
+- Source: [Keitai World Launcher](https://keitaiarchive.org/downloads.html)
 - [Internet Archive mirror](https://archive.org/download/omni-public-pile/Mushihimesama_Gaiden_doja.zip)
+- Game record: [DoJa archive record](https://wakkatobakka.github.io/doja-archive/games/mushihimesama-gaiden--aa7c5a9c/index.html)
 - Import: Find the Japanese Mushihimesama Gaiden entry in Keitai World Launcher. Import the complete DoJa ZIP.
 
 ## Mutant Alert
@@ -744,8 +758,9 @@ SHA-256: `677551517d997378baf27adb8f089f4ebaea0cee2ae00621b999059656ef6f57`
 - Platform: DoJa
 - Edition: English patch · Localized
 - Files: `ENGLISH_PATCH-Localized__Rockman_DASH__Great_Adventure_on_5_Islands_doja.zip`
-- Source: [Keitai World Launcher entry](https://wakkatobakka.github.io/doja-archive/games/rockman-dash-great-adventure-on-5-islands--ad429f85/index.html)
+- Source: [Keitai World Launcher](https://keitaiarchive.org/downloads.html)
 - [Internet Archive mirror](https://archive.org/download/omni-public-pile/ENGLISH_PATCH-Localized__Rockman_DASH__Great_Adventure_on_5_Islands_doja.zip)
+- Game record: [DoJa archive record](https://wakkatobakka.github.io/doja-archive/games/rockman-dash-great-adventure-on-5-islands--ad429f85/index.html)
 - Source status: In Keitai World Launcher, select `[ENGLISH PATCH-Localized] Rockman DASH, Great Adventure on 5 Islands`.
 - Import: Choose **English Patch, Localized**. Keep the complete DoJa package together and load the ZIP.
 
@@ -780,8 +795,9 @@ SHA-256: `677551517d997378baf27adb8f089f4ebaea0cee2ae00621b999059656ef6f57`
 - Platform: DoJa
 - Edition: English patch
 - Files: `ENGLISH_PATCH__Sonic_Jump_doja.zip`
-- Source: [Keitai World Launcher entry](https://wakkatobakka.github.io/doja-archive/games/sonic-jump--48b3c9a0/index.html)
+- Source: [Keitai World Launcher](https://keitaiarchive.org/downloads.html)
 - [Internet Archive mirror](https://archive.org/download/omni-public-pile/ENGLISH_PATCH__Sonic_Jump_doja.zip)
+- Game record: [DoJa archive record](https://wakkatobakka.github.io/doja-archive/games/sonic-jump--48b3c9a0/index.html)
 - Source status: In Keitai World Launcher, select `[ENGLISH PATCH] Sonic Jump`.
 - Import: Use the **English Patch** entry and load the entire DoJa ZIP.
 
