@@ -449,16 +449,32 @@ SHA-256: `59ed43fcf04339a441b010ed66f87d15df58942bba3a2c32ffae65f1f9c19bf5`
 
 - Platform: DoCoMo STAR
 - Edition: Original Japanese release · Keitai World Launcher's **Online** variant and recovered SD data
-- Files: Online STAR game and recovered SD data, packaged as the two ZIPs below.
-- Source: [Keitai World Launcher](https://keitaiarchive.org/downloads.html)
-- Import: Use Omni Player **0.6.2 or later**. The Online variant supplies the files Omni expects for offline play.
+- Import: Use Omni Player **0.6.2 or later**. You can import the single ZIP bundle or make two ZIPs from a fresh Keitai World Launcher download.
 
-1. In Keitai World Launcher on Windows, select the full **Kingdom Hearts Coded** entry and download the **Online** variant. Side Episode has a separate entry.
-2. Under the launcher's `data/downloads` folder, open the Coded STAR game folder, then open `Online`. ZIP its `bin` and `sp` folders together as `Kingdom_Hearts_Coded_Star.zip`. The ZIP should contain `bin/Kingdom_Hearts_Coded.jar`, `bin/Kingdom_Hearts_Coded.jam`, and `sp/Kingdom_Hearts_Coded.sp`.
-3. Use your recovered `Kingdom_Hearts_Coded_sdcarddata.zip` if you already have it. To make it from the launcher's extracted copy, open `data/tools/OpenDoja/.opendoja/storage/ext0/SD_BIND/SVC0000Kingdom_Hearts_Coded.jam` in the launcher folder. ZIP the 29 files inside, including `A0000001.TXT`, as `Kingdom_Hearts_Coded_sdcarddata.zip`.
-4. Copy both ZIPs to Android. In Omni, tap **Load Game**, select both ZIPs in the same file picker, and tap **Open**. Omni also accepts both archives inside one ZIP. The first import prepares the STAR program and audio.
+### Use the single ZIP bundle
 
-If Omni reports **missing original data** for `original/initial.sp`, check that your STAR ZIP includes `sp/Kingdom_Hearts_Coded.sp` from `Online`. If you need a fresh copy, close Coded on PC and move any existing `Kingdom_Hearts_Coded.sp` out of `Online/sp`. Choose **Redownload** in Keitai World Launcher, then zip the new `bin` and `sp` folders from `Online` before launching Coded on PC. Load the new ZIP with your existing SD-data ZIP.
+Copy `Kingdom_Hearts_Coded_STAR_and_SD.zip` to Android. In Omni Player, tap **Load Game**, select the ZIP as downloaded, and tap **Open**. Then follow **First launch** below.
+
+### Make the two ZIPs from Keitai World Launcher
+
+1. In Keitai World Launcher on Windows, download the **Online** variant of the full **Kingdom Hearts Coded** game. **Side Episode** has its own entry. [Keitai World Launcher](https://keitaiarchive.org/downloads.html)
+2. Open `data/downloads/Kingdom_Hearts_Coded_star/Online` in the launcher folder. Select the `bin` and `sp` folders together and compress them into `Kingdom_Hearts_Coded_Star.zip`. When you open the ZIP, you should see `bin` and `sp` right away. Check for these three files:
+   - `bin/Kingdom_Hearts_Coded.jar`
+   - `bin/Kingdom_Hearts_Coded.jam`
+   - `sp/Kingdom_Hearts_Coded.sp` (**5,184 bytes**)
+3. In the launcher folder, open `data/tools/OpenDoja/.opendoja/storage/ext0/SD_BIND`. Compress the whole `SVC0000Kingdom_Hearts_Coded.jam` folder into `Kingdom_Hearts_Coded_sdcarddata.zip`. The ZIP should open to that folder, with 29 files inside it, including `A0000001.TXT`. If you already have the recovered SD-data ZIP, use it for this step.
+4. Copy both ZIPs to Android. In Omni Player, tap **Load Game**, select **both ZIPs in the same file picker**, then tap **Open**. If your picker opens a file as soon as you tap it, press and hold the first ZIP, then tap the second to select both.
+
+### First launch
+
+1. Keep Omni Player open while it prepares the game. You may see **Preparing Coded audio** below the search box. The first import can take over a minute.
+2. Once **Kingdom Hearts coded** appears in your library under **DoCoMo STAR**, tap its entry to launch it.
+3. If you see `open failed: ENOENT (No such file or directory)` and the game is already visible behind the popup, tap **Close**, then tap **Kingdom Hearts coded** in the library. This is the sequence that reached the title screen with **New Game** in testing.
+
+### Import troubleshooting
+
+- If you see `Failed to read 'Ljava/lang/Record;` while importing the two ZIPs, go to Android **Settings → Apps → Omni Player → Force stop**. Reopen Omni and select the same two ZIPs together again.
+- If you see `missing original data: original/initial.sp`, open the STAR ZIP and check `sp/Kingdom_Hearts_Coded.sp`. It should be **5,184 bytes** and come from the launcher's `Online/sp` folder.
 
 <details>
 <summary>Verify the Online JAR if Omni says Unsupported</summary>
@@ -467,7 +483,7 @@ If Omni reports **missing original data** for `original/initial.sp`, check that 
 
 </details>
 
-- Credits: Original game by Square Enix. [Yuvi and the Keitai recovery team](https://medium.com/@yuviapp/the-big-one-saving-kingdom-hearts-coded-from-keitai-jail-2ff715e4ea18) recovered the phone release. Desktop STAR support by the [openDoJa contributors](https://github.com/GrenderG/openDoJa). Omni’s English overlay is an independent, heavily AI-assisted effort. Aid1043 translated the demo and has worked on a separate translation of the original.
+- Credits: Original game by Square Enix. Yuvi and the Keitai recovery team recovered the phone release. Desktop STAR support by the openDoJa contributors. Omni’s English overlay is an independent, heavily AI-assisted effort. Aid1043 translated the demo and has worked on a separate translation of the original. [Yuvi’s recovery write-up](https://medium.com/@yuviapp/the-big-one-saving-kingdom-hearts-coded-from-keitai-jail-2ff715e4ea18) · [openDoJa](https://github.com/GrenderG/openDoJa)
 - English: Omni includes a partial translation of menus and story text and timed English subtitles for four movies. Open the in-game three-dot menu and choose **Import English Patch** when you have a compatible translation ZIP. **Use Built-in English** restores the bundled translation. Some later scenes and movies remain in Japanese. Avatar Kingdom account services are unavailable offline.
 
 ## Kingdom Hearts V CAST
