@@ -11,7 +11,7 @@ Find your game, choose the edition listed below, then open **Omni → Load Game*
 Choose a game
 -------------
 
-This table covers 63 games across flip phones, Zeebo, N-Gage, and Zune HD. The iPhone guide has 32 titles, including the iPhone edition of DOOM II RPG. Both editions of that game count as one title in Omni’s 94-game library. Tap a game name for the exact filename and import notes. A few source pages offer several editions. For those, follow the choices in the game’s notes. For DoJa, use the named entry and variant in [Keitai World Launcher](https://keitaiarchive.org/downloads.html).
+This table covers flip phones, Zeebo, N-Gage, and Zune HD. [All supported editions](./SUPPORTED_GAMES.txt) includes the iPhone lineup. DOOM II RPG has separate BREW and iPhone editions, each with its own saves. Tap a game name for the exact filename and import notes. A few source pages offer several editions. For those, follow the choices in the game’s notes. For DoJa, use the named entry and variant in [Keitai World Launcher](https://keitaiarchive.org/downloads.html).
 
 The Internet Archive mirror downloads the listed file directly. Use the source selection and extraction steps when getting files from the original source.
 
@@ -507,7 +507,9 @@ Copy `Kingdom_Hearts_Coded_STAR_and_SD.zip` to Android. In Omni Player, tap **Lo
    - `bin/Kingdom_Hearts_Coded.jam`
    - `sp/Kingdom_Hearts_Coded.sp` (**5,184 bytes**)
 3. In the launcher folder, open `data/tools/OpenDoja/.opendoja/storage/ext0/SD_BIND`. Compress the whole `SVC0000Kingdom_Hearts_Coded.jam` folder into `Kingdom_Hearts_Coded_sdcarddata.zip`. The ZIP should open to that folder, with 29 files inside it, including `A0000001.TXT`. If you already have the recovered SD-data ZIP, use it for this step.
-4. Copy both ZIPs to Android. In Omni Player, tap **Load Game**, select **both ZIPs in the same file picker**, then tap **Open**. If your picker opens a file as soon as you tap it, press and hold the first ZIP, then tap the second to select both.
+4. Copy both ZIPs to Android. Tap **Load Game**.
+   - **Omni Player 0.7.3 and later** — Select both ZIPs together or pick one at a time in either order. Omni shows which part it still needs. Tap **Finish later** to pause. Resume from **Load Game** or the library menu within 24 hours. If the temporary files expire, select the originals again.
+   - **Omni Player 0.6.2** — Select **both ZIPs in the same file picker**, then tap **Open**. If tapping a ZIP opens it immediately, press and hold the first ZIP, then tap the second to select both.
 
 ### First launch
 
@@ -518,7 +520,8 @@ Copy `Kingdom_Hearts_Coded_STAR_and_SD.zip` to Android. In Omni Player, tap **Lo
 ### Import troubleshooting
 
 - If you see `Failed to read 'Ljava/lang/Record;` while importing the two ZIPs, go to Android **Settings → Apps → Omni Player → Force stop**. Reopen Omni and select the same two ZIPs together again.
-- If you see `missing original data: original/initial.sp`, open the STAR ZIP and check `sp/Kingdom_Hearts_Coded.sp`. It should be **5,184 bytes** and come from the launcher's `Online/sp` folder.
+- **Missing starting file or `original/initial.sp`?** The starting file comes from the original Online game. It’s separate from your save. On 0.7.3 and later, tap **Choose .sp or STAR ZIP**. Select the full Online STAR ZIP again or choose `Online/sp/Kingdom_Hearts_Coded.sp` (**5,184 bytes**). If the checklist still shows all 29 SD files, leave the SD ZIP alone.
+- **On 0.6.2**, check that `sp/Kingdom_Hearts_Coded.sp` in the STAR ZIP is the **5,184-byte** file from the launcher’s `Online/sp` folder. Select the corrected STAR ZIP and the SD ZIP together.
 
 <details>
 <summary>Verify the Online JAR if Omni says Unsupported</summary>

@@ -1,6 +1,10 @@
-OMNI PLAYER 0.6.2 — SUPPORTED GAMES
+OMNI PLAYER — SUPPORTED GAMES
 
-94 titles across 96 edition entries.
+94 titles across 96 editions. DOOM II RPG has BREW and iPhone editions.
+Monster Hunter i has English and Japanese editions.
+
+Public builds and release notes
+https://github.com/Wakkatobakka/Omni-Player/releases
 
 Players supply the matching original game files. Install the Omni update, then choose Load Game.
 

@@ -2,7 +2,9 @@
 
 Play original flip-phone, early iPhone, N-Gage, Zeebo, and Zune HD games on Android. Bring the matching game files, tap **Load Game**, and launch them from one library. Omni includes the compatibility bridges.
 
-**94 titles · 96 editions · Android 11+ · ARM64 · Public beta 0.6.2**
+[![Omni Player public releases](https://img.shields.io/github/v/release/Wakkatobakka/Omni-Player?include_prereleases&sort=date&label=Public%20beta&color=1e6d85)](https://github.com/Wakkatobakka/Omni-Player/releases) [![Omni title count](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fwakkatobakka.github.io%2Fassets%2Fomni-catalog.json&query=%24.games.length&label=Titles&color=1e6d85)](https://wakkatobakka.github.io/#games)
+
+**Android 11+ · ARM64** · [All supported editions](./SUPPORTED_GAMES.txt)
 
 **[Download the Android APK](https://github.com/Wakkatobakka/Omni-Player/releases)** · **[Find a game](https://wakkatobakka.github.io/#games)**
 
@@ -20,14 +22,16 @@ These are both *DOOM II RPG*. On the left is the BREW edition for the LG AX830. 
 
 1. **Install Omni.** Open **Assets** on the newest public beta and download the APK. If you already have Omni, install over your existing public build to keep your library and saves.
 2. **Find your edition.** The [game finder](https://wakkatobakka.github.io/#games) and the guides below identify the original files you need. Some games came out on several phones under the same name.
-3. <a name="game-library"></a>**Tap Load Game.** Select the matching files, let the import finish, then tap the tile in [your library](./assets/omni/library-screenshot.jpg).
+3. <a name="game-library"></a>**Tap Load Game.** Select the matching files, let the import finish, then tap the game in your library. Omni prepares its bridge on demand and reuses it next time.
+
+[See an example library](./assets/omni/library-screenshot.jpg) · The counter shows the games imported on that phone.
 
 
 ## Find a game
 
 - **Flip phones, N-Gage, Zeebo, and Zune HD.** The [Omni Game Guide](./GAME_GUIDE.md#choose-a-game) covers BREW, DoJa, DoCoMo STAR, J2ME, ExEn, plus classic N-Gage, N-Gage 2.0, Zeebo, and Zune HD releases.
 - **Early iPhone.** The [Apple Bridge Game Guide](https://github.com/Wakkatobakka/Apple-Bridge/blob/main/GAME_GUIDE.md#choose-a-game) identifies the original `.ipa` to import directly into Omni. [Apple Bridge](https://github.com/Wakkatobakka/Apple-Bridge) is also available on its own.
-- **Looking for a specific build?** The [supported editions list](./SUPPORTED_GAMES.txt) gives the platform, edition, and bridge version.
+- **Looking for a specific build?** Search **⋮ → Supported editions** by game, platform or edition. The [full list](./SUPPORTED_GAMES.txt) also gives each bridge version.
 
 ## See it running
 
@@ -76,6 +80,12 @@ Load the supported English J2ME edition of *The Elder Scrolls IV: Oblivion* and 
 <a name="load-a-game"></a>
 
 **Which file do I pick?** Follow your edition’s guide. Keep matching multi-file ZIP, RAR, or 7z archives together. Supported standalone JAR, EXN, `.n-gage`, and Zune HD `.zcp` files can be loaded directly. Use the complete original `.ipa` for iPhone games.
+
+**Partway through a Kingdom Hearts coded import?** In 0.7.3 and later, you can load the two ZIPs in either order. **Finish later** lets you resume for up to 24 hours. [Import steps and missing file help](./GAME_GUIDE.md#game-kingdom-hearts-coded)
+
+**Making room on your phone?** Open **⋮ → Manage storage**. If **Review cleanup** appears, choose a group and tap **Check selection** to see the files and sizes. Scanning leaves everything in place. **Remove selected files** is permanent. Cleanup keeps your original games and saves. Seeing 0 B available to clean up is fine.
+
+I found 491 old bridge folders on my phone. 😅 I wrote up [what I cleaned out and how I cut the APK from 790.22 MB to 314.93 MB](https://github.com/Wakkatobakka/Omni-Player/releases/tag/v0.7.3) when I shipped 0.7.3.
 
 **Installing the APK.** Android may ask you to allow installs from the browser or file manager that opened it.
 
